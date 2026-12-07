@@ -4,551 +4,582 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Eurotec · Ingeniería informática en Colindres (Cantabria)</title>
-<meta name="claude:search" content="Web corporativa oscura y tecnológica de una empresa de informática: servicios, soporte remoto con descargas, asistente para elegir servicio, marcas, nosotros y contacto. Estilo terminal con red de partículas animada y degradados cian y violeta.">
+<meta name="claude:search" content="Web corporativa clara de una empresa de informática de Colindres: placa base ilustrada e interactiva con sus seis servicios, explorador de servicios, asistente para elegir servicio, descargas de soporte remoto, marcas, nosotros y contacto. Azul cobalto, blanco y un acento ámbar.">
 <meta name="description" content="Eurotec Sistemas y Desarrollos Informáticos: reparación y venta de equipos, diseño web y hosting, servicios a empresas, software de gestión, copias de seguridad y recuperación de datos en Colindres, Cantabria.">
 <meta property="og:title" content="Eurotec · Ingeniería informática">
-<meta property="og:description" content="La Solución Global en tecnología para empresas, profesionales y particulares del oriente de Cantabria.">
+<meta property="og:description" content="La Solución Global en tecnología para empresas, profesionales, administraciones y particulares del oriente de Cantabria.">
 <meta property="og:type" content="website">
-<meta name="theme-color" content="#05070d">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2305070d'/%3E%3Cpath d='M20 18h26v7H28v4h15v7H28v4h18v7H20z' fill='%2322d3ee'/%3E%3C/svg%3E">
+<meta name="theme-color" content="#1b3bd0">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231b3bd0'/%3E%3Cpath d='M21 17h23v7H29v5h13v7H29v5h15v7H21z' fill='%23fff'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"LocalBusiness","name":"Eurotec Sistemas y Desarrollos Informáticos S.L.U.","telephone":"+34942651370","email":"eurotec@eurotec.es","address":{"@type":"PostalAddress","streetAddress":"C/ Heliodoro Fernández, 6 bajo","postalCode":"39750","addressLocality":"Colindres","addressRegion":"Cantabria","addressCountry":"ES"},"geo":{"@type":"GeoCoordinates","latitude":43.3958903,"longitude":-3.4503573},"url":"https://www.eurotec.es"}
 </script>
 <style>
+/*
+VOICE: claro, cercano y preciso; un taller técnico de confianza, no una nave espacial.
+IDEA: la placa base. Cada servicio es un componente conectado al mismo núcleo: la "Solución Global".
+PICTURE: placa base dibujada en SVG; sus pistas se trazan al cargar y cada chip abre su servicio.
+COLOUR y TYPE: azul cobalto comprometido en bandas a sangre, papel blanco azulado, tinta marino, ámbar solo para llamar. Onest.
+LAYOUT: banda azul con titular y placa, filas amplias en papel, explorador de servicios, banda azul de soporte, contacto con mapa.
+*/
 :root{
-  --bg:#05070d; --bg2:#0a0f1c; --card:rgba(255,255,255,.035); --line:rgba(148,197,255,.12);
-  --txt:#e6edf7; --mut:#8b9bb4; --c1:#22d3ee; --c2:#6366f1; --c3:#a855f7; --ok:#34d399;
-  --grad:linear-gradient(120deg,var(--c1),var(--c2) 55%,var(--c3));
-  --mono:'JetBrains Mono',ui-monospace,monospace; --sans:'Space Grotesk',system-ui,sans-serif;
+  color-scheme:light;
+  --blue:#1b3bd0; --blue-d:#132a9c; --blue-dd:#0c1d70; --on-blue:#ffffff; --on-blue-2:#c8d1ff;
+  --paper:#f5f6fb; --white:#ffffff; --ink:#10153a; --mut:#4a5278; --line:#dde1ef; --tint:#e9edff;
+  --amber:#ffb81c; --amber-d:#e5a200;
+  --ease-out:cubic-bezier(.23,1,.32,1); --ease-io:cubic-bezier(.77,0,.175,1);
+  --r:14px;
 }
-*{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth}
-body{font-family:var(--sans);background:var(--bg);color:var(--txt);line-height:1.6;overflow-x:hidden}
-a{color:inherit;text-decoration:none}
-img{max-width:100%;display:block}
-.wrap{width:min(1180px,92vw);margin:0 auto}
-.mono{font-family:var(--mono)}
-.grad{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
-::selection{background:var(--c2);color:#fff}
+*{box-sizing:border-box;margin:0;padding:0;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{font:17px/1.6 'Onest',system-ui,sans-serif;background:var(--paper);color:var(--ink);overflow-x:clip;font-variant-numeric:tabular-nums}
+a{color:inherit;text-underline-offset:3px}
+img,svg{display:block;max-width:100%}
+::selection{background:var(--amber);color:var(--ink)}
+:focus-visible{outline:3px solid var(--amber);outline-offset:3px;border-radius:6px}
+.wrap{width:min(1200px,90vw);margin:0 auto}
+h1,h2,h3{line-height:1.08;letter-spacing:-.025em;text-wrap:balance;font-weight:800}
+h2{font-size:clamp(2rem,3.6vw,3rem)}
+h3{font-size:1.35rem;letter-spacing:-.015em;font-weight:700}
+p{max-width:68ch}
+.lead{font-size:1.15rem;color:var(--mut)}
+.ico{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;flex:none}
 
-/* fondo */
-#net{position:fixed;inset:0;z-index:-2;opacity:.55}
-.gridbg{position:fixed;inset:0;z-index:-3;background:
-  radial-gradient(1200px 600px at 80% -10%,rgba(99,102,241,.18),transparent 60%),
-  radial-gradient(900px 500px at -10% 30%,rgba(34,211,238,.10),transparent 60%),
-  linear-gradient(var(--line) 1px,transparent 1px) 0 0/48px 48px,
-  linear-gradient(90deg,var(--line) 1px,transparent 1px) 0 0/48px 48px,var(--bg);
-  mask-image:linear-gradient(#000 0,#000 70%,transparent)}
-.glow{position:fixed;width:420px;height:420px;border-radius:50%;pointer-events:none;z-index:-1;
-  background:radial-gradient(circle,rgba(34,211,238,.12),transparent 65%);transform:translate(-50%,-50%);transition:opacity .3s}
+/* botones */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.55rem;min-height:48px;padding:.7rem 1.3rem;border-radius:999px;font:600 1rem/1 inherit;font-family:inherit;text-decoration:none;cursor:pointer;border:1.5px solid transparent;
+  transition:transform 160ms var(--ease-out),background-color 200ms ease,border-color 200ms ease,color 200ms ease}
+.btn:active{transform:scale(.97)}
+.btn.call{background:var(--amber);color:var(--ink)}
+.btn.solid{background:var(--blue);color:#fff}
+.btn.ghost{border-color:currentColor;background:transparent;color:inherit}
+@media (hover:hover) and (pointer:fine){
+  .btn.call:hover{background:var(--amber-d)}
+  .btn.solid:hover{background:var(--blue-d)}
+  .btn.ghost:hover{background:rgba(255,255,255,.1)}
+  .on-paper .btn.ghost:hover{background:var(--tint)}
+}
 
-/* barra superior */
-.topbar{font-family:var(--mono);font-size:.78rem;color:var(--mut);border-bottom:1px solid var(--line);background:rgba(5,7,13,.6)}
-.topbar .wrap{display:flex;gap:1.5rem;justify-content:flex-end;padding:.45rem 0;flex-wrap:wrap}
-.topbar a:hover{color:var(--c1)}
-.dot{display:inline-block;width:7px;height:7px;border-radius:50%;background:var(--ok);box-shadow:0 0 10px var(--ok);margin-right:.4rem;animation:pulse 2s infinite}
-@keyframes pulse{50%{opacity:.35}}
-
-header.nav{position:sticky;top:0;z-index:50;backdrop-filter:blur(14px);background:rgba(5,7,13,.72);border-bottom:1px solid var(--line)}
-header.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:68px}
-.logo{display:flex;align-items:center;gap:.6rem;font-weight:700;font-size:1.35rem;letter-spacing:.02em}
-.logo svg{width:34px;height:34px}
-.logo small{display:block;font-family:var(--mono);font-size:.6rem;color:var(--mut);font-weight:400;letter-spacing:.12em}
-nav.menu{display:flex;gap:.3rem;align-items:center}
-nav.menu a{padding:.5rem .9rem;border-radius:10px;font-size:.95rem;color:var(--mut);transition:.2s}
-nav.menu a:hover,nav.menu a.on{color:var(--txt);background:var(--card)}
-.btn{display:inline-flex;align-items:center;gap:.5rem;padding:.75rem 1.3rem;border-radius:12px;font-weight:600;font-size:.95rem;border:1px solid var(--line);transition:.25s;cursor:pointer;background:var(--card);color:var(--txt);font-family:inherit}
-.btn:hover{border-color:var(--c1);box-shadow:0 0 0 1px var(--c1),0 0 24px rgba(34,211,238,.25)}
-.btn.pri{background:var(--grad);border:none;color:#05070d}
-.btn.pri:hover{filter:brightness(1.12);box-shadow:0 8px 30px rgba(99,102,241,.45)}
-nav.menu .btn{margin-left:.6rem;padding:.55rem 1rem;color:#05070d}
-.burger{display:none;background:none;border:1px solid var(--line);border-radius:10px;width:44px;height:44px;color:var(--txt);cursor:pointer}
+/* cabecera */
+.util{background:var(--blue-dd);color:var(--on-blue-2);font-size:.88rem}
+.util .wrap{display:flex;gap:1.6rem;justify-content:flex-end;flex-wrap:wrap;padding:.45rem 0}
+.util a{text-decoration:none;display:inline-flex;gap:.4rem;align-items:center}
+.util a:hover{color:#fff}
+.util .ico{width:16px;height:16px}
+header.top{position:sticky;top:0;z-index:40;background:var(--white);border-bottom:1px solid var(--line)}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;height:72px}
+.brand{display:flex;align-items:center;gap:.7rem;text-decoration:none}
+.brand svg{width:40px;height:40px}
+.brand b{font-size:1.4rem;font-weight:800;letter-spacing:-.03em;display:block;line-height:1}
+.brand small{font-size:.78rem;color:var(--mut)}
+nav.menu{display:flex;align-items:center;gap:.2rem}
+nav.menu a{text-decoration:none;padding:.6rem .9rem;border-radius:999px;color:var(--mut);font-weight:500;transition:color 200ms ease,background-color 200ms ease}
+nav.menu a.on{color:var(--blue);background:var(--tint)}
+@media (hover:hover){nav.menu a:hover{color:var(--ink)}}
+nav.menu .btn{margin-left:.6rem;color:var(--ink)}
+.burger{display:none;width:48px;height:48px;border-radius:12px;border:1px solid var(--line);background:var(--white);cursor:pointer;color:var(--ink);place-items:center}
 
 /* hero */
-.hero{min-height:calc(100vh - 100px);display:grid;grid-template-columns:1.1fr .9fr;gap:3rem;align-items:center;padding:4rem 0}
-.tag{display:inline-flex;align-items:center;gap:.5rem;font-family:var(--mono);font-size:.78rem;color:var(--c1);border:1px solid rgba(34,211,238,.3);background:rgba(34,211,238,.06);padding:.35rem .8rem;border-radius:999px;margin-bottom:1.4rem}
-h1{font-size:clamp(2.4rem,5.4vw,4.3rem);line-height:1.04;letter-spacing:-.03em;font-weight:700}
-.typed{font-family:var(--mono);color:var(--c1);word-break:break-word}
-.caret{display:inline-block;width:.55em;height:1em;background:var(--c1);vertical-align:-.12em;margin-left:2px;animation:blink 1s steps(1) infinite}
-@keyframes blink{50%{opacity:0}}
-.hero p.lead{font-size:1.15rem;color:var(--mut);margin:1.4rem 0 2rem;max-width:560px}
+.hero{background:var(--blue);color:var(--on-blue);overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:3rem;align-items:center;padding:4.5rem 0 5rem}
+.hero h1{font-size:clamp(2.6rem,5.2vw,4.4rem);letter-spacing:-.035em}
+.hero h1 span{color:var(--amber)}
+.hero .lead{color:var(--on-blue-2);margin:1.3rem 0 2rem;font-size:1.2rem}
 .hero .ctas{display:flex;gap:.8rem;flex-wrap:wrap}
-.chips{display:flex;gap:.5rem;flex-wrap:wrap;margin-top:2.2rem}
-.chips span{font-family:var(--mono);font-size:.75rem;color:var(--mut);border:1px solid var(--line);padding:.3rem .7rem;border-radius:8px}
-
-.term{border:1px solid var(--line);border-radius:18px;background:linear-gradient(180deg,rgba(15,23,42,.85),rgba(5,7,13,.9));box-shadow:0 30px 80px rgba(0,0,0,.5),0 0 0 1px rgba(99,102,241,.12) inset;overflow:hidden;transform:perspective(1200px) rotateY(-8deg) rotateX(3deg);transition:transform .6s}
-.term:hover{transform:none}
-.term .bar{display:flex;gap:.45rem;padding:.8rem 1rem;border-bottom:1px solid var(--line);align-items:center}
-.term .bar i{width:11px;height:11px;border-radius:50%;background:#ff5f57}
-.term .bar i:nth-child(2){background:#febc2e}.term .bar i:nth-child(3){background:#28c840}
-.term .bar b{margin-left:auto;font-family:var(--mono);font-size:.72rem;color:var(--mut);font-weight:400}
-.term pre{font-family:var(--mono);font-size:.84rem;padding:1.2rem 1.3rem;min-height:330px;white-space:pre-wrap;color:#c7d2fe;line-height:1.75}
-.term .k{color:var(--c1)}.term .g{color:var(--ok)}.term .m{color:var(--mut)}.term .p{color:var(--c3)}
+.audience{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:2.2rem;color:var(--on-blue-2);font-size:.95rem;align-items:center}
+.audience b{color:#fff;font-weight:600;margin-right:.2rem}
+.audience span{padding:.25rem .75rem;border-radius:999px;background:rgba(255,255,255,.1)}
+.board{position:relative}
+.board svg{width:100%;height:auto;overflow:visible}
+.board .hint{margin-top:.9rem;color:var(--on-blue-2);font-size:.92rem;text-align:center}
+.trace{fill:none;stroke:#7f93ff;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round;transition:stroke 200ms ease}
+.trace.hot{stroke:var(--amber);stroke-width:3}
+.pad{fill:#7f93ff;transition:fill 200ms ease}
+.pad.hot{fill:var(--amber)}
+.chip{cursor:pointer;outline:none}
+.chip rect.body{fill:#fff;transition:fill 200ms ease,transform 160ms var(--ease-out);transform-box:fill-box;transform-origin:center}
+.chip text{fill:var(--ink);font:700 15px 'Onest',sans-serif;pointer-events:none}
+.chip text.s{font-weight:500;font-size:11.5px;fill:var(--mut)}
+.chip:hover rect.body,.chip:focus-visible rect.body,.chip.hot rect.body{fill:var(--amber)}
+.chip:active rect.body{transform:scale(.97)}
+.chip:focus-visible rect.body{stroke:#fff;stroke-width:3}
+.pin{fill:#c8d1ff}
+.cpu-t{fill:#fff;font:800 22px 'Onest',sans-serif;letter-spacing:-.02em}
+.cpu-s{fill:var(--on-blue-2);font:500 12px 'Onest',sans-serif}
 
 /* secciones */
-section{padding:6rem 0;position:relative}
-.sec-h{margin-bottom:3rem;max-width:720px}
-.sec-h .idx{font-family:var(--mono);color:var(--c1);font-size:.85rem;margin-bottom:.6rem}
-.sec-h h2{font-size:clamp(2rem,3.6vw,2.9rem);line-height:1.1;letter-spacing:-.02em}
-.sec-h p{color:var(--mut);margin-top:1rem;font-size:1.08rem}
+section{padding:clamp(4rem,8vw,6.5rem) 0}
+.sec-h{display:grid;gap:1rem;margin-bottom:3rem;max-width:760px}
 
 /* áreas */
-.areas{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
-.area{position:relative;padding:2rem;border-radius:20px;border:1px solid var(--line);background:var(--card);overflow:hidden;cursor:pointer;transition:.3s;text-align:left;color:inherit;font:inherit}
-.area::before{content:"";position:absolute;inset:0;background:radial-gradient(400px circle at var(--x,50%) var(--y,50%),rgba(34,211,238,.14),transparent 45%);opacity:0;transition:.3s}
-.area:hover::before{opacity:1}
-.area:hover{transform:translateY(-4px);border-color:rgba(34,211,238,.4)}
-.area .ic{width:54px;height:54px;border-radius:14px;display:grid;place-items:center;background:rgba(99,102,241,.12);border:1px solid rgba(99,102,241,.3);margin-bottom:1.4rem}
-.area .ic svg{width:28px;height:28px;stroke:var(--c1)}
-.area small{font-family:var(--mono);font-size:.72rem;color:var(--c1);letter-spacing:.1em;text-transform:uppercase}
-.area h3{font-size:1.4rem;margin:.3rem 0 .6rem}
-.area p{color:var(--mut);font-size:.96rem}
-.area .go{margin-top:1.3rem;font-family:var(--mono);font-size:.82rem;color:var(--txt);display:flex;gap:.4rem;align-items:center}
-.area:hover .go{color:var(--c1)}
+.rows{border-top:1px solid var(--line)}
+.row{display:grid;grid-template-columns:72px minmax(0,1.1fr) minmax(0,1.4fr) auto;gap:2rem;align-items:center;padding:2rem .5rem;border-bottom:1px solid var(--line);text-decoration:none;cursor:pointer;background:none;border-left:0;border-right:0;border-top:0;width:100%;text-align:left;font:inherit;color:inherit;transition:background-color 200ms ease}
+.row .badge{width:64px;height:64px;border-radius:16px;background:var(--tint);color:var(--blue);display:grid;place-items:center}
+.row .badge .ico{width:30px;height:30px}
+.row h3{font-size:1.6rem}
+.row p{color:var(--mut)}
+.row .arrow{width:48px;height:48px;border-radius:50%;border:1.5px solid var(--line);display:grid;place-items:center;color:var(--blue);transition:transform 200ms var(--ease-out),background-color 200ms ease,color 200ms ease}
+@media (hover:hover) and (pointer:fine){.row:hover{background:var(--white)}.row:hover .arrow{background:var(--blue);color:#fff;transform:translateX(4px)}}
 
-/* servicios explorador */
-.explorer{display:grid;grid-template-columns:320px 1fr;gap:1.4rem;align-items:start}
-.tabs{display:flex;flex-direction:column;gap:.5rem;position:sticky;top:90px}
-.tabs button{display:flex;align-items:center;gap:.8rem;text-align:left;padding:1rem 1.1rem;border-radius:14px;border:1px solid var(--line);background:transparent;color:var(--mut);font:inherit;font-size:.98rem;cursor:pointer;transition:.2s}
-.tabs button .n{font-family:var(--mono);font-size:.75rem;opacity:.6}
-.tabs button:hover{color:var(--txt);background:var(--card)}
-.tabs button.on{color:var(--txt);border-color:rgba(34,211,238,.5);background:linear-gradient(90deg,rgba(34,211,238,.10),transparent);box-shadow:inset 3px 0 0 var(--c1)}
-.panel{border:1px solid var(--line);border-radius:22px;background:var(--card);padding:2.4rem;min-height:520px;position:relative;overflow:hidden}
-.panel .pv{display:none;animation:fade .45s ease}
-.panel .pv.on{display:block}
-@keyframes fade{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
-.pv .head{display:flex;gap:1.2rem;align-items:center;margin-bottom:1.4rem}
-.pv .head .ic{width:64px;height:64px;border-radius:16px;display:grid;place-items:center;background:var(--grad);flex:none}
-.pv .head .ic svg{width:32px;height:32px;stroke:#05070d}
-.pv h3{font-size:1.8rem;line-height:1.15}
-.pv .sub{font-family:var(--mono);font-size:.78rem;color:var(--c1)}
-.pv p{color:#c3cede;margin-bottom:1rem;font-size:1.04rem}
-.pv strong{color:var(--txt)}
-.feat{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:.9rem;margin:1.6rem 0}
-.feat div{padding:1.1rem 1.2rem;border-radius:14px;border:1px solid var(--line);background:rgba(5,7,13,.5)}
-.feat b{display:block;margin-bottom:.3rem}
-.feat span{color:var(--mut);font-size:.9rem}
-.pills{display:flex;flex-wrap:wrap;gap:.5rem;margin:1.2rem 0}
-.pills span{font-family:var(--mono);font-size:.8rem;padding:.4rem .8rem;border-radius:999px;border:1px solid rgba(239,68,68,.35);color:#fca5a5;background:rgba(239,68,68,.06);transition:.2s}
-.pills span:hover{transform:translateY(-2px);border-color:#f87171}
-.levels{display:flex;gap:.6rem;margin:1rem 0 .4rem}
-.levels button{flex:1;padding:.7rem;border-radius:12px;border:1px solid var(--line);background:transparent;color:var(--mut);font:inherit;cursor:pointer;transition:.2s}
-.levels button.on{background:var(--grad);color:#05070d;border-color:transparent;font-weight:600}
-.secstack{display:grid;gap:.5rem;margin-top:1rem}
-.secstack div{display:flex;align-items:center;gap:.7rem;padding:.7rem 1rem;border-radius:12px;border:1px solid var(--line);font-family:var(--mono);font-size:.85rem;transition:.35s}
-.secstack div i{width:10px;height:10px;border-radius:50%;background:#334155;transition:.35s}
-.secstack div.act{border-color:rgba(52,211,153,.45);background:rgba(52,211,153,.06)}
-.secstack div.act i{background:var(--ok);box-shadow:0 0 10px var(--ok)}
-.steps{counter-reset:s;display:grid;gap:.7rem;margin:1.4rem 0}
-.steps li{list-style:none;counter-increment:s;display:flex;gap:1rem;align-items:flex-start;padding:1rem 1.1rem;border-radius:14px;border:1px solid var(--line);background:rgba(5,7,13,.45)}
-.steps li::before{content:"0" counter(s);font-family:var(--mono);color:var(--c1);font-weight:600}
-.steps li span{color:#c3cede}
+/* explorador */
+.explorer{display:grid;grid-template-columns:300px minmax(0,1fr);gap:1.5rem;align-items:start}
+.tabs{display:grid;gap:.4rem;position:sticky;top:96px}
+.tabs button{display:flex;align-items:center;gap:.8rem;min-height:52px;padding:.75rem 1rem;border-radius:12px;border:1px solid transparent;background:transparent;color:var(--mut);font:500 1rem/1.25 inherit;font-family:inherit;text-align:left;cursor:pointer;transition:background-color 200ms ease,color 200ms ease}
+.tabs button .ico{color:var(--blue)}
+.tabs button[aria-selected=true]{background:var(--blue);color:#fff;font-weight:600}
+.tabs button[aria-selected=true] .ico{color:var(--amber)}
+@media (hover:hover){.tabs button:not([aria-selected=true]):hover{background:var(--tint);color:var(--ink)}}
+.panel{background:var(--white);border:1px solid var(--line);border-radius:20px;padding:clamp(1.5rem,3.5vw,2.8rem);min-height:540px}
+.pv{display:none}
+.pv.on{display:block;animation:pvIn 260ms var(--ease-out)}
+@keyframes pvIn{from{opacity:0;transform:translateY(6px);filter:blur(2px)}}
+.pv h3{font-size:clamp(1.7rem,2.6vw,2.2rem);margin-bottom:1rem}
+.pv>p{color:var(--mut);margin-bottom:1rem}
+.pv strong{color:var(--ink)}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:1px;background:var(--line);border:1px solid var(--line);border-radius:var(--r);overflow:hidden;margin:1.6rem 0}
+.facts div{background:var(--white);padding:1.2rem 1.3rem}
+.facts b{display:block;margin-bottom:.35rem}
+.facts span{color:var(--mut);font-size:.95rem}
+.steps{list-style:none;counter-reset:s;display:grid;gap:0;margin:1.5rem 0;border-left:2px solid var(--tint);padding-left:1.4rem}
+.steps li{counter-increment:s;position:relative;padding:.7rem 0;color:var(--mut)}
+.steps li::before{content:counter(s);position:absolute;left:calc(-1.4rem - 15px);top:.75rem;width:28px;height:28px;border-radius:50%;background:var(--blue);color:#fff;font-size:.85rem;font-weight:700;display:grid;place-items:center}
+.steps li b{color:var(--ink)}
+.causes{display:flex;flex-wrap:wrap;gap:.5rem;margin:1.2rem 0 1.4rem}
+.causes span{padding:.4rem .85rem;border-radius:999px;background:var(--tint);color:var(--blue-d);font-size:.92rem;font-weight:500}
+.seg{display:inline-flex;padding:4px;border-radius:999px;background:var(--tint);margin:.6rem 0 1rem}
+.seg button{min-height:44px;padding:0 1.2rem;border:0;border-radius:999px;background:transparent;color:var(--mut);font:600 .95rem inherit;font-family:inherit;cursor:pointer;transition:background-color 200ms ease,color 200ms ease}
+.seg button[aria-pressed=true]{background:var(--blue);color:#fff}
+.layers{display:grid;gap:.45rem}
+.layers div{display:flex;align-items:center;gap:.8rem;padding:.75rem 1rem;border-radius:12px;border:1px solid var(--line);color:var(--mut);transition:background-color 220ms ease,color 220ms ease,border-color 220ms ease}
+.layers div .ico{width:20px;height:20px;opacity:.35;transition:opacity 220ms ease}
+.layers div.act{background:var(--tint);border-color:#c3ccf7;color:var(--ink)}
+.layers div.act .ico{opacity:1;color:var(--blue)}
+.note{font-size:.85rem;color:var(--mut);margin-top:.8rem}
 
 /* software */
-.soft{display:grid;grid-template-columns:1fr 1fr;gap:3rem;align-items:center;border:1px solid var(--line);border-radius:28px;padding:3.2rem;background:linear-gradient(135deg,rgba(99,102,241,.12),rgba(34,211,238,.05) 50%,transparent)}
-.dash{border-radius:18px;border:1px solid var(--line);background:rgba(5,7,13,.8);padding:1.3rem;font-family:var(--mono);font-size:.78rem}
-.dash .row{display:flex;justify-content:space-between;color:var(--mut);margin-bottom:.9rem}
-.bars{display:flex;align-items:flex-end;gap:8px;height:140px;padding:.6rem 0;border-bottom:1px solid var(--line)}
-.bars i{flex:1;border-radius:6px 6px 2px 2px;background:var(--grad);height:10%;transition:height 1.2s cubic-bezier(.2,.8,.2,1)}
-.mods{display:grid;grid-template-columns:repeat(3,1fr);gap:.5rem;margin-top:1rem}
-.mods span{padding:.6rem;border-radius:10px;border:1px solid var(--line);text-align:center;color:#c7d2fe}
+.soft{background:var(--white);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.soft .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:4rem;align-items:center}
+.flow{display:grid;gap:1rem}
+.flow div{display:grid;grid-template-columns:56px minmax(0,1fr);gap:1rem;align-items:start;padding:1.2rem;border-radius:var(--r);background:var(--paper)}
+.flow .badge{width:56px;height:56px;border-radius:14px;background:var(--blue);color:#fff;display:grid;place-items:center}
+.flow b{display:block;font-size:1.1rem}
+.flow span{color:var(--mut)}
 
 /* asistente */
-.wizard{border:1px solid var(--line);border-radius:24px;background:var(--card);padding:2.4rem;display:grid;grid-template-columns:1fr 1fr;gap:2.4rem}
-.opts{display:grid;gap:.6rem}
-.opts button{padding:1rem 1.2rem;text-align:left;border-radius:14px;border:1px solid var(--line);background:rgba(5,7,13,.5);color:var(--txt);font:inherit;cursor:pointer;transition:.2s;display:flex;gap:.8rem;align-items:center}
-.opts button:hover{border-color:var(--c1)}
-.opts button.on{border-color:var(--c1);background:rgba(34,211,238,.08)}
-.answer{border-radius:18px;border:1px dashed rgba(34,211,238,.35);padding:1.8rem;display:flex;flex-direction:column;justify-content:center;min-height:260px}
-.answer .mono{color:var(--c1);font-size:.8rem;margin-bottom:.5rem}
-.answer h4{font-size:1.5rem;margin-bottom:.6rem}
-.answer p{color:var(--mut);margin-bottom:1.2rem}
+.wizard{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:1.5rem}
+.opts{display:grid;gap:.5rem}
+.opts button{display:flex;align-items:center;gap:.9rem;min-height:58px;padding:.8rem 1.1rem;border-radius:var(--r);border:1px solid var(--line);background:var(--white);color:var(--ink);font:500 1rem/1.3 inherit;font-family:inherit;text-align:left;cursor:pointer;transition:background-color 200ms ease,border-color 200ms ease,transform 160ms var(--ease-out)}
+.opts button .ico{color:var(--blue)}
+.opts button:active{transform:scale(.98)}
+.opts button[aria-pressed=true]{border-color:var(--blue);background:var(--tint)}
+@media (hover:hover){.opts button:hover{border-color:#b9c3f3}}
+.answer{border-radius:20px;background:var(--blue);color:#fff;padding:2.2rem;display:flex;flex-direction:column;justify-content:center;min-height:320px}
+.answer small{color:var(--on-blue-2);font-size:.95rem}
+.answer h3{font-size:1.9rem;margin:.4rem 0 .7rem}
+.answer p{color:var(--on-blue-2);margin-bottom:1.5rem}
+.answer .ctas{display:flex;gap:.6rem;flex-wrap:wrap}
+.answer .swap{transition:opacity 200ms ease,filter 200ms ease}
+.answer .swap.out{opacity:0;filter:blur(3px)}
 
 /* soporte */
-.support{display:grid;grid-template-columns:1fr 1fr;gap:1.2rem}
-.dl{border:1px solid var(--line);border-radius:22px;background:var(--card);padding:2rem}
-.os{display:inline-flex;border:1px solid var(--line);border-radius:12px;padding:4px;margin:1rem 0 1.4rem}
-.os button{padding:.5rem 1rem;border-radius:9px;border:none;background:transparent;color:var(--mut);font:inherit;cursor:pointer}
-.os button.on{background:var(--txt);color:var(--bg);font-weight:600}
-.dlist{display:grid;gap:.7rem}
-.dlist a{display:flex;align-items:center;justify-content:space-between;padding:1rem 1.2rem;border-radius:14px;border:1px solid var(--line);background:rgba(5,7,13,.5);transition:.2s}
-.dlist a:hover{border-color:var(--c1);transform:translateX(4px)}
-.dlist a b{display:block}
-.dlist a small{color:var(--mut);font-family:var(--mono);font-size:.75rem}
-.dlist a .arr{font-family:var(--mono);color:var(--c1)}
-.detected{font-family:var(--mono);font-size:.75rem;color:var(--ok)}
-
-/* marcas */
-.marquee{overflow:hidden;mask-image:linear-gradient(90deg,transparent,#000 12%,#000 88%,transparent);padding:1rem 0}
-.track{display:flex;gap:1rem;width:max-content;animation:scroll 40s linear infinite}
-.marquee:hover .track{animation-play-state:paused}
-.track span{font-weight:700;font-size:1.35rem;letter-spacing:.04em;padding:1rem 2rem;border:1px solid var(--line);border-radius:14px;color:#94a3b8;background:var(--card);white-space:nowrap;transition:.2s}
-.track span:hover{color:var(--txt);border-color:var(--c1);text-shadow:0 0 18px rgba(34,211,238,.6)}
-@keyframes scroll{to{transform:translateX(-50%)}}
+.support{background:var(--blue);color:#fff}
+.support .sec-h p{color:var(--on-blue-2)}
+.sup-grid{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:1.5rem}
+.sup-card{background:var(--blue-d);border-radius:20px;padding:clamp(1.5rem,3vw,2.4rem)}
+.sup-card h3{display:flex;align-items:center;gap:.6rem;margin-bottom:.4rem}
+.sup-card>p{color:var(--on-blue-2)}
+.support .seg{background:rgba(255,255,255,.1);margin:1.4rem 0 .4rem}
+.support .seg button{color:var(--on-blue-2)}
+.support .seg button[aria-pressed=true]{background:#fff;color:var(--blue-d)}
+.detected{display:block;font-size:.88rem;color:var(--on-blue-2);margin-bottom:1rem}
+.dl{display:grid;gap:.6rem}
+.dl a{display:flex;align-items:center;justify-content:space-between;gap:1rem;min-height:64px;padding:.9rem 1.2rem;border-radius:var(--r);background:#fff;color:var(--ink);text-decoration:none;transition:transform 160ms var(--ease-out),background-color 200ms ease}
+.dl a:active{transform:scale(.98)}
+.dl a b{display:block}
+.dl a small{color:var(--mut)}
+.dl a .ico{color:var(--blue)}
+@media (hover:hover){.dl a:hover{background:#fff7e3}}
+.sup-card .steps{border-color:rgba(255,255,255,.18)}
+.sup-card .steps li{color:var(--on-blue-2)}
+.sup-card .steps li::before{background:var(--amber);color:var(--ink)}
+.sup-card .steps li b{color:#fff}
 
 /* nosotros */
-.about{display:grid;grid-template-columns:1fr 1fr;gap:3rem;align-items:start}
-.timeline{border-left:1px solid var(--line);padding-left:1.6rem;display:grid;gap:1.6rem}
-.timeline div{position:relative}
-.timeline div::before{content:"";position:absolute;left:calc(-1.6rem - 6px);top:.45rem;width:11px;height:11px;border-radius:50%;background:var(--bg);border:2px solid var(--c1)}
-.timeline b{display:block;font-size:1.1rem}
-.timeline span{color:var(--mut)}
-.acts{display:grid;grid-template-columns:1fr 1fr;gap:.7rem}
-.acts div{padding:1rem;border-radius:14px;border:1px solid var(--line);background:var(--card);font-size:.95rem;display:flex;gap:.6rem;align-items:flex-start}
-.acts div::before{content:"›";color:var(--c1);font-family:var(--mono);font-weight:700}
-.who{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:1.4rem}
-.who span{font-family:var(--mono);font-size:.8rem;padding:.35rem .8rem;border-radius:8px;background:rgba(99,102,241,.12);color:#c7d2fe}
+.about{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:4rem;align-items:start}
+.story{display:grid;gap:1.8rem;margin-top:2rem}
+.story div{display:grid;grid-template-columns:14px minmax(0,1fr);gap:1rem}
+.story i{width:14px;height:14px;border-radius:50%;border:3px solid var(--blue);margin-top:.45rem;background:var(--paper)}
+.story b{display:block;font-size:1.15rem}
+.story span{color:var(--mut)}
+.who{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:2rem}
+.who span{padding:.4rem .9rem;border-radius:999px;background:var(--white);border:1px solid var(--line);font-weight:500;font-size:.95rem}
+.acts{list-style:none;background:var(--white);border:1px solid var(--line);border-radius:20px;padding:.6rem 1.6rem}
+.acts li{display:flex;gap:.9rem;align-items:center;padding:1rem 0;border-bottom:1px solid var(--line)}
+.acts li:last-child{border-bottom:0}
+.acts .ico{color:var(--blue)}
+
+/* marcas */
+.brands{padding-top:0}
+.logos{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));border-top:1px solid var(--line);border-left:1px solid var(--line)}
+.logos span{display:grid;place-items:center;min-height:84px;border-right:1px solid var(--line);border-bottom:1px solid var(--line);font-weight:700;font-size:1.1rem;letter-spacing:-.01em;color:#7a82a6;transition:color 200ms ease,background-color 200ms ease}
+@media (hover:hover){.logos span:hover{color:var(--blue);background:var(--white)}}
 
 /* contacto */
-.contact{display:grid;grid-template-columns:1fr 1.2fr;gap:1.2rem}
-.cards{display:grid;gap:.9rem}
-.cc{display:flex;gap:1rem;align-items:center;padding:1.3rem 1.4rem;border-radius:18px;border:1px solid var(--line);background:var(--card);transition:.2s;position:relative}
-.cc:hover{border-color:var(--c1)}
-.cc .ic{width:48px;height:48px;border-radius:12px;display:grid;place-items:center;background:rgba(34,211,238,.1);flex:none}
-.cc .ic svg{width:22px;height:22px;stroke:var(--c1)}
-.cc small{display:block;color:var(--mut);font-family:var(--mono);font-size:.72rem;text-transform:uppercase;letter-spacing:.08em}
+.contact{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:1.5rem}
+.cards{display:grid;gap:.6rem;align-content:start}
+.cc{display:flex;align-items:center;gap:1rem;padding:1.1rem 1.2rem;border-radius:var(--r);background:var(--white);border:1px solid var(--line);text-decoration:none}
+.cc .badge{width:48px;height:48px;border-radius:12px;background:var(--tint);color:var(--blue);display:grid;place-items:center;flex:none}
+.cc small{display:block;color:var(--mut);font-size:.85rem}
 .cc b{font-size:1.08rem}
-.cc .copy{margin-left:auto;font-family:var(--mono);font-size:.72rem;border:1px solid var(--line);background:none;color:var(--mut);padding:.35rem .6rem;border-radius:8px;cursor:pointer}
-.cc .copy:hover{color:var(--c1);border-color:var(--c1)}
-.map{border-radius:22px;overflow:hidden;border:1px solid var(--line);min-height:420px;position:relative}
-.map iframe{width:100%;height:100%;min-height:420px;border:0;filter:invert(.9) hue-rotate(185deg) saturate(.7) contrast(.95)}
+.copy{margin-left:auto;min-height:40px;padding:0 .9rem;border-radius:999px;border:1px solid var(--line);background:var(--white);color:var(--mut);font:500 .88rem inherit;font-family:inherit;cursor:pointer;transition:transform 160ms var(--ease-out),color 200ms ease,border-color 200ms ease}
+.copy:active{transform:scale(.97)}
+@media (hover:hover){.copy:hover{color:var(--blue);border-color:var(--blue)}}
+.map{border-radius:20px;overflow:hidden;border:1px solid var(--line);min-height:440px;background:var(--tint)}
+.map iframe{width:100%;height:100%;min-height:440px;border:0}
 
-/* footer */
-footer{border-top:1px solid var(--line);padding:3rem 0 2rem;margin-top:3rem;color:var(--mut);font-size:.92rem}
-footer .cols{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:2rem}
-footer h5{color:var(--txt);font-size:.95rem;margin-bottom:.8rem}
-footer a{display:block;padding:.18rem 0}
-footer a:hover,footer button.lk:hover{color:var(--c1)}
-footer button.lk{background:none;border:none;color:inherit;font:inherit;cursor:pointer;padding:.18rem 0;display:block}
-.fund{margin-top:2.4rem;display:flex;justify-content:center}
-.fund img{max-height:70px;background:#fff;border-radius:10px;padding:.4rem .8rem}
-.copyline{margin-top:2rem;padding-top:1.4rem;border-top:1px solid var(--line);display:flex;justify-content:space-between;flex-wrap:wrap;gap:1rem;font-family:var(--mono);font-size:.75rem}
+/* pie */
+footer{background:var(--blue-dd);color:var(--on-blue-2);padding:4rem 0 2rem;font-size:.95rem}
+footer .cols{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.2fr;gap:2.5rem}
+footer h4{color:#fff;font-size:1rem;margin-bottom:.8rem}
+footer a{display:block;padding:.25rem 0;text-decoration:none}
+footer a:hover{color:#fff}
+footer .brand b{color:#fff}
+footer details{border-top:1px solid rgba(255,255,255,.12);padding:.6rem 0}
+footer summary{cursor:pointer;color:#fff;font-weight:500;list-style:none;display:flex;justify-content:space-between;min-height:32px;align-items:center}
+footer summary::after{content:"+";font-size:1.2rem;transition:transform 200ms var(--ease-out)}
+footer details[open] summary::after{transform:rotate(45deg)}
+footer details p{font-size:.88rem;margin:.5rem 0}
+.legal{grid-column:1/-1;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0 2rem;margin-top:1rem}
+.fund{display:flex;justify-content:center;margin-top:2.5rem}
+.fund img{max-height:72px;background:#fff;border-radius:10px;padding:.4rem .8rem}
+.base{margin-top:2rem;padding-top:1.4rem;border-top:1px solid rgba(255,255,255,.12);display:flex;justify-content:space-between;flex-wrap:wrap;gap:1rem;font-size:.85rem}
 
-/* modal */
-dialog{margin:auto;max-width:760px;width:92vw;max-height:84vh;border-radius:22px;border:1px solid var(--line);background:var(--bg2);color:var(--txt);padding:0}
-dialog::backdrop{background:rgba(0,0,0,.7);backdrop-filter:blur(6px)}
-dialog .in{padding:2.2rem;overflow:auto;max-height:84vh}
-dialog h3{font-size:1.6rem;margin-bottom:1rem}
-dialog h4{margin:1.3rem 0 .4rem;color:var(--c1);font-size:1rem}
-dialog p{color:#c3cede;margin-bottom:.6rem}
-dialog .x{position:sticky;top:0;float:right;background:var(--card);border:1px solid var(--line);color:var(--txt);border-radius:10px;width:38px;height:38px;cursor:pointer;font-size:1.1rem}
+/* flotante y aviso */
+.fab{position:fixed;right:1rem;bottom:1rem;z-index:50;box-shadow:0 10px 28px -8px rgba(12,29,112,.5)}
+.toast{position:fixed;left:50%;bottom:1.5rem;z-index:60;background:var(--ink);color:#fff;padding:.75rem 1.2rem;border-radius:12px;font-weight:600;transform:translate(-50%,calc(100% + 2rem));opacity:0;transition:transform 400ms ease,opacity 400ms ease}
+.toast.show{transform:translate(-50%,0);opacity:1}
 
-/* flotante */
-.fab{position:fixed;right:1.2rem;bottom:1.2rem;z-index:60;display:flex;flex-direction:column;gap:.6rem;align-items:flex-end}
-.fab a{display:flex;align-items:center;gap:.6rem;padding:.8rem 1.1rem;border-radius:999px;background:var(--grad);color:#05070d;font-weight:700;box-shadow:0 10px 30px rgba(99,102,241,.45)}
-.toast{position:fixed;left:50%;bottom:2rem;transform:translate(-50%,120px);background:var(--txt);color:var(--bg);padding:.7rem 1.2rem;border-radius:12px;font-weight:600;transition:.35s;z-index:99}
-.toast.show{transform:translate(-50%,0)}
+/* trazado de la placa: el único momento animado */
+.drawn .trace{stroke-dasharray:var(--len);stroke-dashoffset:var(--len);animation:draw 1100ms var(--ease-io) forwards}
+.drawn .pad,.drawn .chip{opacity:0;animation:pop 300ms var(--ease-out) forwards}
+@keyframes draw{to{stroke-dashoffset:0}}
+@keyframes pop{from{opacity:0;transform:scale(.95)}to{opacity:1;transform:none}}
+.chip,.pad{transform-box:fill-box;transform-origin:center}
 
-/* revelar */
-.rv{opacity:0;transform:translateY(26px);transition:opacity .8s ease,transform .8s ease}
-.rv.in{opacity:1;transform:none}
-
-@media (max-width:960px){
-  .hero,.soft,.wizard,.support,.about,.contact,.explorer{grid-template-columns:1fr}
-  .areas{grid-template-columns:1fr}
-  .term{transform:none}
-  .tabs{position:static;flex-direction:row;overflow-x:auto;padding-bottom:.4rem}
-  .tabs button{flex:none}
+@media (max-width:980px){
+  .hero .wrap,.soft .wrap,.wizard,.sup-grid,.about,.contact,.explorer{grid-template-columns:minmax(0,1fr)}
+  .hero .wrap{gap:2.5rem;padding:3rem 0 3.5rem}
+  .tabs{position:static;grid-auto-flow:column;grid-auto-columns:max-content;overflow-x:auto;padding-bottom:.3rem;scroll-snap-type:x mandatory}
+  .tabs button{scroll-snap-align:start}
+  .row{grid-template-columns:56px minmax(0,1fr) auto;gap:1rem}
+  .row p{grid-column:2/3}
+  .row .badge{width:56px;height:56px}
+  .row .arrow{grid-row:1/3;grid-column:3}
+  .logos{grid-template-columns:repeat(4,minmax(0,1fr))}
   footer .cols{grid-template-columns:1fr 1fr}
-  nav.menu{position:fixed;top:68px;left:0;right:0;flex-direction:column;align-items:stretch;background:rgba(5,7,13,.97);padding:1rem 4vw 1.6rem;border-bottom:1px solid var(--line);transform:translateY(-12px);opacity:0;visibility:hidden;pointer-events:none;transition:.3s}
-  nav.menu.open{transform:none;opacity:1;visibility:visible;pointer-events:auto}
-  nav.menu .btn{margin:.6rem 0 0;justify-content:center}
-  .burger{display:grid;place-items:center}
-  .topbar .wrap{justify-content:center}
-  .panel{padding:1.6rem}
-  .soft,.wizard{padding:1.8rem}
+  .legal{grid-template-columns:1fr}
+  nav.menu{position:fixed;top:72px;left:0;right:0;flex-direction:column;align-items:stretch;gap:.2rem;background:var(--white);padding:1rem 5vw 1.5rem;border-bottom:1px solid var(--line);box-shadow:0 20px 30px -20px rgba(16,21,58,.25);
+    opacity:0;visibility:hidden;transform:translateY(-8px);transition:opacity 200ms var(--ease-out),transform 200ms var(--ease-out),visibility 0s 200ms}
+  nav.menu.open{opacity:1;visibility:visible;transform:none;transition:opacity 220ms var(--ease-out),transform 220ms var(--ease-out)}
+  nav.menu a{padding:.9rem 1rem}
+  nav.menu .btn{margin:.6rem 0 0}
+  .burger{display:grid}
+  .util .wrap{justify-content:center;gap:1rem}
 }
-@media (max-width:560px){.acts{grid-template-columns:1fr}footer .cols{grid-template-columns:1fr}.mods{grid-template-columns:1fr 1fr}}
-@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
+@media (max-width:600px){
+  body{font-size:16px}
+  .util .hide-s{display:none}
+  .logos{grid-template-columns:repeat(2,minmax(0,1fr))}
+  footer .cols{grid-template-columns:1fr}
+  .row{padding:1.5rem 0}
+  .fab span{display:none}
+  .fab{width:56px;height:56px;padding:0;border-radius:50%}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .drawn .trace{animation:none;stroke-dashoffset:0}
+  .drawn .pad,.drawn .chip{animation:fade 200ms ease forwards}
+  .pv.on{animation:fade 200ms ease}
+  @keyframes fade{from{opacity:0}to{opacity:1}}
+  *{transition-property:opacity,color,background-color,border-color!important}
+}
 </style>
 </head>
 <body>
-<div class="gridbg"></div>
-<canvas id="net"></canvas>
-<div class="glow" id="glow"></div>
 
-<!-- SVG iconos -->
-<svg width="0" height="0" style="position:absolute">
-  <symbol id="i-pc" viewBox="0 0 24 24" fill="none" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="13" rx="2"/><path d="M8 21h8M12 16v5"/></symbol>
-  <symbol id="i-code" viewBox="0 0 24 24" fill="none" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="m8 7-5 5 5 5M16 7l5 5-5 5M14 4l-4 16"/></symbol>
-  <symbol id="i-biz" viewBox="0 0 24 24" fill="none" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2M3 13h18"/></symbol>
-  <symbol id="i-cloud" viewBox="0 0 24 24" fill="none" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M17.5 19a4.5 4.5 0 1 0-1.3-8.8A6 6 0 0 0 4.5 13 3 3 0 0 0 6 19z"/><path d="M12 12v6m-3-3 3 3 3-3"/></symbol>
-  <symbol id="i-disk" viewBox="0 0 24 24" fill="none" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="5" rx="8" ry="3"/><path d="M4 5v14c0 1.7 3.6 3 8 3s8-1.3 8-3V5M4 12c0 1.7 3.6 3 8 3s8-1.3 8-3"/></symbol>
-  <symbol id="i-web" viewBox="0 0 24 24" fill="none" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></symbol>
-  <symbol id="i-tool" viewBox="0 0 24 24" fill="none" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.2L3 17.8 6.2 21l6.3-6.3a4 4 0 0 0 5.2-5.4l-2.6 2.6-2.4-.6-.6-2.4z"/></symbol>
-  <symbol id="i-phone" viewBox="0 0 24 24" fill="none" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></symbol>
-  <symbol id="i-mail" viewBox="0 0 24 24" fill="none" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 6-10 7L2 6"/></symbol>
-  <symbol id="i-pin" viewBox="0 0 24 24" fill="none" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></symbol>
-  <symbol id="i-head" viewBox="0 0 24 24" fill="none" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 18v-6a9 9 0 0 1 18 0v6"/><path d="M21 19a2 2 0 0 1-2 2h-1v-6h3zM3 19a2 2 0 0 0 2 2h1v-6H3z"/></symbol>
-  <symbol id="i-ticket" viewBox="0 0 24 24" fill="none" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7a2 2 0 0 0 0 4v6h18v-6a2 2 0 0 1 0-4V5H3z"/><path d="M13 5v2m0 4v2m0 4v2"/></symbol>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-pc" viewBox="0 0 24 24"><rect x="2" y="3" width="20" height="13" rx="2"/><path d="M8 21h8M12 16v5"/></symbol>
+  <symbol id="i-code" viewBox="0 0 24 24"><path d="m8 7-5 5 5 5M16 7l5 5-5 5M14 4l-4 16"/></symbol>
+  <symbol id="i-biz" viewBox="0 0 24 24"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2M3 13h18"/></symbol>
+  <symbol id="i-cloud" viewBox="0 0 24 24"><path d="M17.5 19a4.5 4.5 0 1 0-1.3-8.8A6 6 0 0 0 4.5 13 3 3 0 0 0 6 19z"/><path d="M12 11v6m-3-3 3 3 3-3"/></symbol>
+  <symbol id="i-disk" viewBox="0 0 24 24"><ellipse cx="12" cy="5" rx="8" ry="3"/><path d="M4 5v14c0 1.7 3.6 3 8 3s8-1.3 8-3V5M4 12c0 1.7 3.6 3 8 3s8-1.3 8-3"/></symbol>
+  <symbol id="i-web" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></symbol>
+  <symbol id="i-tool" viewBox="0 0 24 24"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.2L3 17.8 6.2 21l6.3-6.3a4 4 0 0 0 5.2-5.4l-2.6 2.6-2.4-.6-.6-2.4z"/></symbol>
+  <symbol id="i-phone" viewBox="0 0 24 24"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></symbol>
+  <symbol id="i-mail" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 6-10 7L2 6"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></symbol>
+  <symbol id="i-head" viewBox="0 0 24 24"><path d="M3 18v-6a9 9 0 0 1 18 0v6"/><path d="M21 19a2 2 0 0 1-2 2h-1v-6h3zM3 19a2 2 0 0 0 2 2h1v-6H3z"/></symbol>
+  <symbol id="i-ticket" viewBox="0 0 24 24"><path d="M3 7a2 2 0 0 0 0 4v6h18v-6a2 2 0 0 1 0-4V5H3z"/><path d="M13 5v2m0 4v2m0 4v2"/></symbol>
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+  <symbol id="i-down" viewBox="0 0 24 24"><path d="M12 4v12m-5-5 5 5 5-5M5 20h14"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12 5 5 9-10"/></symbol>
+  <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3 4 6v6c0 5 3.5 8 8 9 4.5-1 8-4 8-9V6z"/></symbol>
+  <symbol id="i-net" viewBox="0 0 24 24"><rect x="9" y="2" width="6" height="5" rx="1"/><rect x="2" y="17" width="6" height="5" rx="1"/><rect x="16" y="17" width="6" height="5" rx="1"/><path d="M12 7v5M5 17v-2h14v2M12 12v3"/></symbol>
+  <symbol id="i-bug" viewBox="0 0 24 24"><rect x="7" y="7" width="10" height="14" rx="5"/><path d="M12 7V4M9 4l1 3M15 4l-1 3M3 12h4M17 12h4M4 18l3-2M20 18l-3-2M4 6l3 2M20 6l-3 2"/></symbol>
+  <symbol id="i-fire" viewBox="0 0 24 24"><path d="M12 22c4 0 7-3 7-7 0-4-3-6-4-10-2 2-3 4-3 6-1-1-2-2-2-4-3 3-5 5-5 8 0 4 3 7 7 7z"/></symbol>
+  <symbol id="i-chart" viewBox="0 0 24 24"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></symbol>
+  <symbol id="i-life" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4"/><path d="m5.6 5.6 3.6 3.6M14.8 14.8l3.6 3.6M18.4 5.6l-3.6 3.6M9.2 14.8l-3.6 3.6"/></symbol>
+  <symbol id="i-box" viewBox="0 0 24 24"><path d="M21 8 12 3 3 8v8l9 5 9-5z"/><path d="m3 8 9 5 9-5M12 13v8"/></symbol>
+  <symbol id="i-lock" viewBox="0 0 24 24"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></symbol>
+  <symbol id="i-gear" viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"/></symbol>
+  <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></symbol>
 </svg>
 
-<div class="topbar">
+<div class="util">
   <div class="wrap">
-    <span><span class="dot"></span>Servicio técnico activo</span>
-    <a href="tel:+34942651370">☎ 942 65 13 70</a>
-    <a href="#soporte">⌁ Soporte remoto</a>
-    <a href="https://eurotechelp.freshdesk.com" target="_blank" rel="noopener">⌗ Soporte tickets</a>
+    <a href="tel:+34942651370"><svg class="ico"><use href="#i-phone"/></svg>942 65 13 70</a>
+    <a href="#soporte"><svg class="ico"><use href="#i-head"/></svg>Soporte remoto</a>
+    <a href="https://eurotechelp.freshdesk.com" target="_blank" rel="noopener"><svg class="ico"><use href="#i-ticket"/></svg>Soporte tickets</a>
+    <a href="mailto:eurotec@eurotec.es" class="hide-s"><svg class="ico"><use href="#i-mail"/></svg>eurotec@eurotec.es</a>
   </div>
 </div>
 
-<header class="nav">
+<header class="top">
   <div class="wrap">
-    <a href="#inicio" class="logo" aria-label="Eurotec inicio">
-      <svg viewBox="0 0 64 64"><defs><linearGradient id="lg" x1="0" x2="1" y1="0" y2="1"><stop offset="0" stop-color="#22d3ee"/><stop offset=".6" stop-color="#6366f1"/><stop offset="1" stop-color="#a855f7"/></linearGradient></defs><rect width="64" height="64" rx="16" fill="url(#lg)"/><path d="M20 17h25v7H28v5h15v7H28v5h17v7H20z" fill="#05070d"/></svg>
-      <span>Eurotec<small>SISTEMAS · DESARROLLOS</small></span>
+    <a href="#inicio" class="brand" aria-label="Eurotec, inicio">
+      <svg viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="15" fill="#1b3bd0"/><path d="M21 17h23v7H29v5h13v7H29v5h15v7H21z" fill="#fff"/><rect x="47" y="41" width="6" height="7" rx="1.5" fill="#ffb81c"/></svg>
+      <span><b>Eurotec</b><small>Sistemas y Desarrollos Informáticos</small></span>
     </a>
-    <button class="burger" id="burger" aria-label="Abrir menú">☰</button>
-    <nav class="menu" id="menu">
+    <button class="burger" id="burger" aria-label="Abrir menú" aria-expanded="false" aria-controls="menu"><svg class="ico"><use href="#i-menu"/></svg></button>
+    <nav class="menu" id="menu" aria-label="Principal">
       <a href="#inicio">Inicio</a>
       <a href="#servicios">Servicios</a>
       <a href="#nosotros">Nosotros</a>
       <a href="#soporte">Soporte</a>
       <a href="#contacto">Contacto</a>
-      <a href="tel:+34942651370" class="btn pri">Llámanos</a>
+      <a href="tel:+34942651370" class="btn call"><svg class="ico"><use href="#i-phone"/></svg>942 65 13 70</a>
     </nav>
   </div>
 </header>
 
 <main>
-<!-- HERO -->
-<div class="wrap hero" id="inicio">
-  <div class="rv">
-    <div class="tag"><span class="dot"></span>Ingeniería informática · Colindres, Cantabria</div>
-    <h1>La <span class="grad">Solución Global</span><br>en tecnología para<br><span class="typed" id="typed"></span><span class="caret"></span></h1>
-    <p class="lead">Desde una pequeña tienda de informática a empresa referente de las TIC en el oriente de Cantabria. Equipos, software, web, redes y seguridad en un solo sitio.</p>
-    <div class="ctas">
-      <a href="#servicios" class="btn pri">Ver servicios →</a>
-      <a href="#soporte" class="btn">Soporte remoto</a>
+<div class="hero" id="inicio">
+  <div class="wrap">
+    <div>
+      <h1>Toda tu informática, <span>conectada</span> en un solo sitio</h1>
+      <p class="lead">De pequeña tienda de informática a empresa referente de las TIC en el oriente de Cantabria. Equipos, software, web, redes y seguridad: la Solución Global de Eurotec.</p>
+      <div class="ctas">
+        <a href="#servicios" class="btn call">Ver servicios<svg class="ico"><use href="#i-arrow"/></svg></a>
+        <a href="#soporte" class="btn ghost">Soporte remoto</a>
+      </div>
+      <div class="audience"><b>Para</b><span>empresas</span><span>profesionales</span><span>administraciones públicas</span><span>particulares</span></div>
     </div>
-    <div class="chips"><span>Reparación</span><span>Software a medida</span><span>Hosting</span><span>Backups</span><span>Recuperación de datos</span><span>Redes</span></div>
-  </div>
-  <div class="term rv" aria-hidden="true">
-    <div class="bar"><i></i><i></i><i></i><b>eurotec@colindres:~</b></div>
-    <pre id="term"></pre>
+    <div class="board">
+      <svg id="board" viewBox="0 0 560 440" role="group" aria-label="Placa con los seis servicios de Eurotec. Pulsa un servicio para verlo.">
+        <rect x="10" y="10" width="540" height="420" rx="26" fill="#132a9c"/>
+        <rect x="10" y="10" width="540" height="420" rx="26" fill="none" stroke="#3a57e0" stroke-width="2"/>
+        <circle cx="38" cy="38" r="7" fill="#0c1d70"/><circle cx="522" cy="38" r="7" fill="#0c1d70"/><circle cx="38" cy="402" r="7" fill="#0c1d70"/><circle cx="522" cy="402" r="7" fill="#0c1d70"/>
+        <g id="traces"></g>
+        <g id="cpu" transform="translate(205 160)">
+          <g id="pins"></g>
+          <rect width="150" height="120" rx="14" fill="#0c1d70" stroke="#7f93ff" stroke-width="2"/>
+          <text class="cpu-t" x="75" y="62" text-anchor="middle">EUROTEC</text>
+          <text class="cpu-s" x="75" y="84" text-anchor="middle">Solución Global</text>
+        </g>
+        <g id="chips"></g>
+      </svg>
+      <p class="hint">Pulsa un componente para ver el servicio</p>
+    </div>
   </div>
 </div>
 
-<!-- ÁREAS -->
-<section>
+<section class="on-paper" aria-labelledby="areas-t">
   <div class="wrap">
-    <div class="sec-h rv"><div class="idx">// 01 · áreas principales</div><h2>Tres pilares, <span class="grad">un solo equipo</span></h2></div>
-    <div class="areas">
-      <button class="area rv" data-goto="6"><div class="ic"><svg><use href="#i-pc"/></svg></div><small>Ingeniería informática</small><h3>Reparación y venta de equipos</h3><p>Ordenadores de sobremesa y portátiles, impresoras y TPVs. Diagnóstico preciso y presupuesto antes de empezar.</p><div class="go">explorar →</div></button>
-      <button class="area rv" data-goto="5"><div class="ic"><svg><use href="#i-web"/></svg></div><small>Ingeniería informática</small><h3>Diseño web y hosting</h3><p>Soluciones profesionales para sacar el máximo partido a tu presencia en Internet: web, dominios y soporte.</p><div class="go">explorar →</div></button>
-      <button class="area rv" data-goto="1"><div class="ic"><svg><use href="#i-biz"/></svg></div><small>Ingeniería informática</small><h3>Servicios a empresas</h3><p>Asesoramiento, mantenimiento preventivo y correctivo, redes locales y seguridad integral a tu medida.</p><div class="go">explorar →</div></button>
+    <div class="sec-h"><h2 id="areas-t">Tres áreas de ingeniería informática</h2></div>
+    <div class="rows">
+      <button class="row" data-goto="6"><span class="badge"><svg class="ico"><use href="#i-tool"/></svg></span><h3>Reparación y venta de equipos</h3><p>Ordenadores de sobremesa y portátiles, impresoras y TPVs. Diagnóstico preciso y presupuesto antes de empezar.</p><span class="arrow"><svg class="ico"><use href="#i-arrow"/></svg></span></button>
+      <button class="row" data-goto="5"><span class="badge"><svg class="ico"><use href="#i-web"/></svg></span><h3>Diseño web y hosting</h3><p>Soluciones profesionales para sacar el máximo partido a tu presencia en Internet: web, dominios y soporte.</p><span class="arrow"><svg class="ico"><use href="#i-arrow"/></svg></span></button>
+      <button class="row" data-goto="1"><span class="badge"><svg class="ico"><use href="#i-biz"/></svg></span><h3>Servicios a empresas</h3><p>Asesoramiento, mantenimiento preventivo y correctivo, redes locales y seguridad integral a tu medida.</p><span class="arrow"><svg class="ico"><use href="#i-arrow"/></svg></span></button>
     </div>
   </div>
 </section>
 
-<!-- SERVICIOS -->
-<section id="servicios">
+<section id="servicios" style="padding-top:0" class="on-paper">
   <div class="wrap">
-    <div class="sec-h rv"><div class="idx">// 02 · nuestros servicios</div><h2>Todo lo que tu negocio <span class="grad">necesita</span></h2><p>Pulsa cada servicio para ver qué incluye.</p></div>
-    <div class="explorer rv">
-      <div class="tabs" id="tabs">
-        <button class="on" data-t="1"><span class="n">01</span>Servicios a empresas</button>
-        <button data-t="2"><span class="n">02</span>Desarrollos software</button>
-        <button data-t="3"><span class="n">03</span>Copias de seguridad remotas</button>
-        <button data-t="4"><span class="n">04</span>Recuperación de datos</button>
-        <button data-t="5"><span class="n">05</span>Diseño web y hosting</button>
-        <button data-t="6"><span class="n">06</span>Reparación y venta de equipos</button>
-      </div>
+    <div class="sec-h"><h2>Nuestros servicios</h2><p class="lead">Elige un servicio para ver todo lo que incluye.</p></div>
+    <div class="explorer">
+      <div class="tabs" id="tabs" role="tablist" aria-label="Servicios"></div>
       <div class="panel">
-        <!-- 1 -->
-        <div class="pv on" data-p="1">
-          <div class="head"><div class="ic"><svg><use href="#i-biz"/></svg></div><div><div class="sub">mantenimiento · redes · seguridad</div><h3>Servicios a empresas</h3></div></div>
-          <p>Mantenimiento para empresas con una confianza creciente de nuestros clientes.</p>
-          <div class="feat">
+        <div class="pv" data-p="1" role="tabpanel">
+          <h3>Servicios a empresas</h3>
+          <p>Mantenimiento para empresas, con la confianza creciente de nuestros clientes.</p>
+          <div class="facts">
             <div><b>Asesoramiento y mantenimiento</b><span><strong>Preventivo:</strong> mantener los sistemas funcionando antes de que fallen. <strong>Correctivo:</strong> configuración, instalación y restauración tras una avería, dentro del tiempo de respuesta fijado en el contrato.</span></div>
-            <div><b>Instalación y configuración de redes locales</b><span>Desde el proyecto hasta la puesta en marcha: el máximo rendimiento con el menor coste en equipos, compartiendo recursos y optimizando la estructura informática de la empresa.</span></div>
+            <div><b>Redes locales</b><span>Instalación y configuración desde el proyecto hasta la puesta en marcha: máximo rendimiento con el menor coste en equipos, compartiendo recursos y optimizando la estructura informática de la empresa.</span></div>
           </div>
-          <p><strong>Seguridad.</strong> Proyecto de seguridad integral dimensionado según las necesidades. Elige un nivel:</p>
-          <div class="levels" id="levels"><button data-l="2">Básico</button><button data-l="4" class="on">Medio</button><button data-l="5">Alto</button></div>
-          <div class="secstack" id="secstack">
-            <div><i></i>Administración de red</div>
-            <div><i></i>Copias de seguridad</div>
-            <div><i></i>Antivirus</div>
-            <div><i></i>Cortafuegos (firewall)</div>
-            <div><i></i>Recuperación ante desastres</div>
+          <p><strong>Seguridad.</strong> Un proyecto de seguridad integral dimensionado según tus necesidades, en tres niveles. Elige uno para ver un ejemplo:</p>
+          <div class="seg" id="levels" role="group" aria-label="Nivel de seguridad"><button data-l="2" aria-pressed="false">Básico</button><button data-l="4" aria-pressed="true">Medio</button><button data-l="5" aria-pressed="false">Alto</button></div>
+          <div class="layers" id="layers">
+            <div><svg class="ico"><use href="#i-net"/></svg>Administración de red</div>
+            <div><svg class="ico"><use href="#i-cloud"/></svg>Copias de seguridad</div>
+            <div><svg class="ico"><use href="#i-bug"/></svg>Antivirus</div>
+            <div><svg class="ico"><use href="#i-shield"/></svg>Cortafuegos (firewall)</div>
+            <div><svg class="ico"><use href="#i-life"/></svg>Recuperación ante desastres</div>
           </div>
-          <p class="mono" style="font-size:.75rem;color:var(--mut);margin-top:.8rem">* Ilustración orientativa. Cada proyecto se dimensiona a medida.</p>
+          <p class="note">Ejemplo orientativo: cada proyecto se dimensiona a medida.</p>
         </div>
-        <!-- 2 -->
-        <div class="pv" data-p="2">
-          <div class="head"><div class="ic"><svg><use href="#i-code"/></svg></div><div><div class="sub">software de gestión a medida</div><h3>Desarrollos software</h3></div></div>
+        <div class="pv" data-p="2" role="tabpanel">
+          <h3>Desarrollos software</h3>
           <p>Software de gestión <strong>dirigido a PYMES y comercios</strong>, con el objetivo de facilitar los procesos empresariales y comerciales.</p>
-          <p>Desarrollamos <strong>software de gestión a medida</strong>: estudiamos cada proyecto y proponemos una solución según los objetivos y necesidades de cada cliente.</p>
+          <p>Hacemos <strong>software de gestión a medida</strong>: estudiamos cada proyecto y proponemos una solución según los objetivos y necesidades de cada cliente.</p>
           <ol class="steps">
-            <li><span><strong>Estudio</strong> del proyecto y de cómo trabaja tu negocio.</span></li>
-            <li><span><strong>Propuesta</strong> de una solución ajustada a tus objetivos.</span></li>
-            <li><span><strong>Desarrollo e implantación</strong> del software de gestión.</span></li>
+            <li><b>Estudiamos tu proyecto</b> y cómo trabaja tu negocio.</li>
+            <li><b>Proponemos una solución</b> ajustada a tus objetivos y necesidades.</li>
+            <li><b>Desarrollamos el software de gestión</b> a tu medida.</li>
           </ol>
-          <a href="#contacto" class="btn pri">Cuéntanos tu proyecto →</a>
+          <a href="#contacto" class="btn solid">Contar mi proyecto<svg class="ico"><use href="#i-arrow"/></svg></a>
         </div>
-        <!-- 3 -->
-        <div class="pv" data-p="3">
-          <div class="head"><div class="ic"><svg><use href="#i-cloud"/></svg></div><div><div class="sub">backups locales y online</div><h3>Copias de seguridad remotas</h3></div></div>
+        <div class="pv" data-p="3" role="tabpanel">
+          <h3>Copias de seguridad remotas</h3>
           <p>Perder todos o parte de los datos de un ordenador puede suponer <strong>costes económicos elevados</strong>.</p>
-          <p>Para Eurotec la seguridad de los datos es una prioridad. Ofrecemos un abanico de servicios y soluciones de <strong>copias de seguridad (backups)</strong> adaptados a las necesidades informáticas de cada empresa: desde <strong>procesos automáticos locales</strong> hasta <strong>backups online</strong> a través de Internet.</p>
-          <div class="feat">
-            <div><b>⟳ Copias locales automáticas</b><span>Procesos programados en tus propias instalaciones.</span></div>
-            <div><b>☁ Backups online</b><span>Tus datos protegidos fuera de la oficina, a través de Internet.</span></div>
+          <p>Para Eurotec la seguridad de los datos es una prioridad. Ofrecemos servicios y soluciones de <strong>copias de seguridad (backups)</strong> adaptados a las necesidades informáticas de cada empresa: desde <strong>procesos automáticos locales</strong> hasta <strong>backups online</strong> a través de Internet.</p>
+          <div class="facts">
+            <div><b>Copias locales automáticas</b><span>Procesos programados en tus propias instalaciones.</span></div>
+            <div><b>Backups online</b><span>Tus datos protegidos fuera de la oficina, a través de Internet.</span></div>
           </div>
-          <a href="#contacto" class="btn pri">Proteger mis datos →</a>
+          <a href="#contacto" class="btn solid">Proteger mis datos<svg class="ico"><use href="#i-arrow"/></svg></a>
         </div>
-        <!-- 4 -->
-        <div class="pv" data-p="4">
-          <div class="head"><div class="ic"><svg><use href="#i-disk"/></svg></div><div><div class="sub">discos duros · personal cualificado</div><h3>Recuperación de datos</h3></div></div>
-          <p>Elegir una empresa profesional es la decisión más importante a la hora de recuperar datos.</p>
-          <p>La pérdida de datos puede venir de muchas causas:</p>
-          <div class="pills">
-            <span>Virus</span><span>Formateo</span><span>Discos dañados</span><span>Borrado accidental</span><span>Sabotaje</span><span>Incendio</span><span>Inundación</span><span>Fallo mecánico</span><span>Bloqueo del sistema</span><span>Particiones perdidas</span><span>Subidas de tensión</span><span>Golpes</span>
-          </div>
+        <div class="pv" data-p="4" role="tabpanel">
+          <h3>Recuperación de datos</h3>
+          <p>Elegir una empresa profesional es la decisión más importante a la hora de recuperar datos de un disco duro. La pérdida de datos puede venir de muchas causas:</p>
+          <div class="causes"><span>Virus</span><span>Formateo</span><span>Discos dañados</span><span>Borrado accidental</span><span>Sabotaje</span><span>Incendio</span><span>Inundación</span><span>Fallo mecánico</span><span>Bloqueo del sistema</span><span>Particiones perdidas</span><span>Subidas de tensión</span><span>Golpes</span></div>
           <p><strong>Nunca dejes tus discos en manos inexpertas:</strong> recuperar archivos requiere personal altamente cualificado y equipos especializados.</p>
-          <a href="tel:+34942651370" class="btn pri">Llamar ahora · 942 65 13 70</a>
+          <a href="tel:+34942651370" class="btn call"><svg class="ico"><use href="#i-phone"/></svg>Llamar al 942 65 13 70</a>
         </div>
-        <!-- 5 -->
-        <div class="pv" data-p="5">
-          <div class="head"><div class="ic"><svg><use href="#i-web"/></svg></div><div><div class="sub">web · dominios · soporte</div><h3>Diseño web y hosting</h3></div></div>
+        <div class="pv" data-p="5" role="tabpanel">
+          <h3>Diseño web y hosting</h3>
           <p>Soluciones profesionales para ayudarte a <strong>sacar el máximo partido a tu presencia en Internet</strong>.</p>
-          <div class="feat">
+          <div class="facts">
             <div><b>Diseño y alojamiento web</b><span>Tu web diseñada y publicada en nuestro hosting.</span></div>
             <div><b>Gestión de dominios</b><span>Registro y gestión de tu dirección en Internet.</span></div>
             <div><b>Soporte técnico</b><span>Te acompañamos cuando lo necesites.</span></div>
           </div>
-          <a href="#contacto" class="btn pri">Pedir información →</a>
+          <a href="#contacto" class="btn solid">Pedir información<svg class="ico"><use href="#i-arrow"/></svg></a>
         </div>
-        <!-- 6 -->
-        <div class="pv" data-p="6">
-          <div class="head"><div class="ic"><svg><use href="#i-tool"/></svg></div><div><div class="sub">calidad y servicio postventa</div><h3>Reparación y venta de equipos</h3></div></div>
-          <p>Reparamos todo tipo de equipos informáticos y periféricos: <strong>ordenadores de sobremesa y portátiles, impresoras y TPVs</strong>. Nuestra principal garantía: la calidad y el servicio postventa.</p>
+        <div class="pv" data-p="6" role="tabpanel">
+          <h3>Reparación y venta de equipos</h3>
+          <p>Reparamos todo tipo de equipos informáticos y periféricos: <strong>ordenadores de sobremesa y portátiles, impresoras y TPVs</strong>. Nuestra principal garantía es la calidad y el servicio postventa.</p>
           <ol class="steps">
-            <li><span><strong>Recepción:</strong> te avisamos en cuanto llega tu equipo.</span></li>
-            <li><span><strong>Diagnóstico y presupuesto:</strong> localizamos la avería con precisión y te damos presupuesto antes de empezar. A menudo te sugerimos mejoras posibles para tu equipo.</span></li>
-            <li><span><strong>Reparación informada:</strong> te consultamos cualquier duda técnica y te contamos otros problemas que encontremos hasta resolver la avería por completo.</span></li>
-            <li><span><strong>Entrega:</strong> excelentes plazos, ajustados a tus necesidades y urgencia.</span></li>
+            <li><b>Te avisamos</b> en cuanto llega tu equipo.</li>
+            <li><b>Diagnosticamos la avería con precisión</b> y te damos presupuesto antes de empezar. A menudo te sugerimos mejoras posibles para tu equipo.</li>
+            <li><b>Te mantenemos informado:</b> te consultamos cualquier duda técnica y te contamos otros problemas que encontremos hasta resolver la avería por completo.</li>
+            <li><b>Plazos excelentes,</b> ajustados a tus necesidades y a tu urgencia.</li>
           </ol>
-          <p>También gestionamos con rapidez las <strong>garantías (RMA)</strong>.</p>
+          <p>También resolvemos con rapidez las <strong>garantías (RMA)</strong>.</p>
         </div>
       </div>
     </div>
   </div>
 </section>
 
-<!-- SOFTWARE -->
-<section>
+<section class="soft on-paper" aria-labelledby="soft-t">
   <div class="wrap">
-    <div class="soft rv">
-      <div>
-        <div class="sec-h" style="margin:0"><div class="idx">// 03 · software de gestión</div><h2>Software propio para <span class="grad">PYMES y comercios</span></h2>
-        <p>Dirigido a PYMES y comercios con el objetivo de facilitar los procesos empresariales y comerciales. Cada proyecto se estudia y se adapta a los objetivos y necesidades del cliente.</p></div>
-        <div class="ctas" style="display:flex;gap:.8rem;margin-top:1.8rem;flex-wrap:wrap"><button class="btn pri" data-goto="2">Saber más →</button><a class="btn" href="#contacto">Contactar</a></div>
-      </div>
-      <div class="dash" aria-hidden="true">
-        <div class="row"><span>▣ panel de gestión</span><span class="g" style="color:var(--ok)">● online</span></div>
-        <div class="bars" id="bars"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
-        <div class="mods"><span>Ventas</span><span>Clientes</span><span>Stock</span><span>Facturas</span><span>TPV</span><span>Informes</span></div>
-      </div>
+    <div>
+      <h2 id="soft-t">Software de gestión para PYMES y comercios</h2>
+      <p class="lead" style="margin:1.2rem 0 2rem">Dirigido a PYMES y comercios con el objetivo de facilitar los procesos empresariales y comerciales.</p>
+      <div style="display:flex;gap:.7rem;flex-wrap:wrap"><button class="btn solid" data-goto="2">Saber más<svg class="ico"><use href="#i-arrow"/></svg></button><a class="btn ghost" href="#contacto">Contactar</a></div>
+    </div>
+    <div class="flow">
+      <div><span class="badge"><svg class="ico"><use href="#i-chart"/></svg></span><p><b>Procesos empresariales</b><span>Menos trabajo repetido en la gestión diaria.</span></p></div>
+      <div><span class="badge"><svg class="ico"><use href="#i-box"/></svg></span><p><b>Procesos comerciales</b><span>Pensado para el día a día de un comercio.</span></p></div>
+      <div><span class="badge"><svg class="ico"><use href="#i-gear"/></svg></span><p><b>A medida</b><span>Estudiamos tu proyecto y proponemos la solución que encaja con tus objetivos.</span></p></div>
     </div>
   </div>
 </section>
 
-<!-- ASISTENTE -->
-<section>
+<section class="on-paper" aria-labelledby="wiz-t">
   <div class="wrap">
-    <div class="sec-h rv"><div class="idx">// 04 · asistente</div><h2>¿Qué necesitas <span class="grad">hoy</span>?</h2><p>Elige tu situación y te decimos por dónde empezar.</p></div>
-    <div class="wizard rv">
-      <div class="opts" id="opts">
-        <button data-a="0">💻 Mi ordenador o impresora no funciona</button>
-        <button data-a="1">🗂️ He perdido archivos o el disco falla</button>
-        <button data-a="2">🌐 Quiero una web o un dominio</button>
-        <button data-a="3">🏢 Mi empresa necesita mantenimiento o red</button>
-        <button data-a="4">📊 Busco un programa de gestión</button>
-        <button data-a="5">🆘 Necesito ayuda en mi equipo ahora</button>
-      </div>
-      <div class="answer" id="answer">
-        <div class="mono">&gt; esperando selección_</div>
-        <h4>Elige una opción</h4>
-        <p>Te recomendaremos el servicio adecuado y la forma más rápida de contactar.</p>
-      </div>
+    <div class="sec-h"><h2 id="wiz-t">¿Qué necesitas hoy?</h2><p class="lead">Elige tu situación y te decimos por dónde empezar.</p></div>
+    <div class="wizard">
+      <div class="opts" id="opts"></div>
+      <div class="answer" aria-live="polite"><div class="swap" id="answer">
+        <small>Tu servicio</small>
+        <h3>Elige una situación</h3>
+        <p>Te diremos qué servicio encaja y la forma más rápida de hablar con nosotros.</p>
+        <div class="ctas"><a class="btn call" href="tel:+34942651370"><svg class="ico"><use href="#i-phone"/></svg>942 65 13 70</a></div>
+      </div></div>
     </div>
   </div>
 </section>
 
-<!-- SOPORTE -->
-<section id="soporte">
+<section class="support" id="soporte" aria-labelledby="sup-t">
   <div class="wrap">
-    <div class="sec-h rv"><div class="idx">// 05 · soporte</div><h2>Soporte <span class="grad">remoto</span> y tickets</h2><p>Descarga la herramienta para tu sistema, ábrela y uno de nuestros técnicos se conectará a tu equipo.</p></div>
-    <div class="support">
-      <div class="dl rv">
-        <h3 style="display:flex;gap:.6rem;align-items:center"><svg width="24" height="24" style="stroke:var(--c1)"><use href="#i-head"/></svg>Soporte remoto</h3>
-        <div class="os" id="os"><button data-os="win" class="on">Windows</button><button data-os="mac">Mac OS</button></div>
+    <div class="sec-h"><h2 id="sup-t">Soporte remoto y por tickets</h2><p class="lead">Descarga la herramienta para tu ordenador, ábrela y uno de nuestros técnicos se conectará para ayudarte.</p></div>
+    <div class="sup-grid">
+      <div class="sup-card">
+        <h3><svg class="ico"><use href="#i-head"/></svg>Soporte remoto</h3>
+        <p>TeamViewer QuickSupport o AnyDesk, la que prefieras.</p>
+        <div class="seg" id="os" role="group" aria-label="Sistema operativo"><button data-os="win" aria-pressed="true">Windows</button><button data-os="mac" aria-pressed="false">Mac OS</button></div>
         <span class="detected" id="detected"></span>
-        <div class="dlist" id="dlist"></div>
+        <div class="dl" id="dl"></div>
       </div>
-      <div class="dl rv">
-        <h3 style="display:flex;gap:.6rem;align-items:center"><svg width="24" height="24" style="stroke:var(--c1)"><use href="#i-ticket"/></svg>Soporte por tickets</h3>
-        <p style="color:var(--mut);margin:1rem 0 1.4rem">Abre una incidencia en nuestro sistema de tickets y haz seguimiento de su estado en todo momento.</p>
-        <ol class="steps" style="margin-top:0">
-          <li><span>Entra en el portal de soporte.</span></li>
-          <li><span>Describe tu incidencia.</span></li>
-          <li><span>Te responderemos y podrás ver el seguimiento.</span></li>
+      <div class="sup-card">
+        <h3><svg class="ico"><use href="#i-ticket"/></svg>Soporte por tickets</h3>
+        <p>Abre una incidencia y sigue su estado en todo momento.</p>
+        <ol class="steps">
+          <li><b>Entra</b> en el portal de soporte.</li>
+          <li><b>Describe</b> tu incidencia.</li>
+          <li><b>Sigue</b> la respuesta del técnico.</li>
         </ol>
-        <a class="btn pri" href="https://eurotechelp.freshdesk.com" target="_blank" rel="noopener">Abrir portal de tickets ↗</a>
+        <a class="btn call" href="https://eurotechelp.freshdesk.com" target="_blank" rel="noopener">Abrir portal de tickets<svg class="ico"><use href="#i-arrow"/></svg></a>
       </div>
     </div>
   </div>
 </section>
 
-<!-- MARCAS -->
-<section style="padding-top:2rem">
-  <div class="wrap"><div class="sec-h rv" style="text-align:center;margin:0 auto 2rem"><div class="idx">// 06 · partners</div><h2>Trabajamos con <span class="grad">las mejores marcas</span></h2></div></div>
-  <div class="marquee"><div class="track" id="track"></div></div>
-</section>
-
-<!-- NOSOTROS -->
-<section id="nosotros">
+<section id="nosotros" class="on-paper" aria-labelledby="about-t">
   <div class="wrap about">
-    <div class="rv">
-      <div class="sec-h" style="margin-bottom:2rem"><div class="idx">// 07 · nosotros</div><h2>De tienda de barrio a <span class="grad">referente TIC</span></h2></div>
-      <div class="timeline">
-        <div><b>Los inicios</b><span>Eurotec nació como una pequeña tienda de informática.</span></div>
-        <div><b>El crecimiento</b><span>Hoy es empresa referente de las TIC en el oriente de Cantabria.</span></div>
-        <div><b>La Solución Global</b><span>Productos, servicios y soporte en un solo lugar, con un equipo de profesionales ilusionados con el proyecto y preparados para las necesidades de las nuevas tecnologías.</span></div>
+    <div>
+      <h2 id="about-t">De pequeña tienda a referente TIC del oriente de Cantabria</h2>
+      <div class="story">
+        <div><i></i><p><b>Los inicios</b><span>Eurotec empezó como una pequeña tienda de informática.</span></p></div>
+        <div><i></i><p><b>El crecimiento</b><span>Hoy es una empresa referente de las TIC en el oriente de Cantabria.</span></p></div>
+        <div><i></i><p><b>La Solución Global</b><span>Productos, servicios y soporte en un solo sitio, con un equipo de profesionales ilusionados con el proyecto y preparados para las necesidades de las nuevas tecnologías.</span></p></div>
       </div>
       <div class="who"><span>Empresas</span><span>Profesionales</span><span>Administraciones públicas</span><span>Particulares</span></div>
     </div>
-    <div class="rv">
-      <h3 style="margin-bottom:1rem;font-size:1.3rem">Nuestra actividad</h3>
-      <div class="acts">
-        <div>Venta y distribución de productos informáticos</div>
-        <div>Fabricación de ordenadores</div>
-        <div>Desarrollo de aplicaciones de software de gestión</div>
-        <div>Soluciones de Internet</div>
-        <div>Servicio técnico y mantenimiento de equipos y sistemas</div>
-        <div>Hosting</div>
-        <div>Consultoría de protección de datos</div>
-      </div>
-    </div>
+    <ul class="acts" aria-label="Nuestra actividad">
+      <li><svg class="ico"><use href="#i-box"/></svg>Venta y distribución de productos informáticos</li>
+      <li><svg class="ico"><use href="#i-pc"/></svg>Fabricación de ordenadores</li>
+      <li><svg class="ico"><use href="#i-code"/></svg>Desarrollo de aplicaciones de software de gestión</li>
+      <li><svg class="ico"><use href="#i-web"/></svg>Soluciones de Internet</li>
+      <li><svg class="ico"><use href="#i-tool"/></svg>Servicio técnico y mantenimiento de equipos y sistemas</li>
+      <li><svg class="ico"><use href="#i-cloud"/></svg>Hosting</li>
+      <li><svg class="ico"><use href="#i-lock"/></svg>Consultoría de protección de datos</li>
+    </ul>
   </div>
 </section>
 
-<!-- CONTACTO -->
-<section id="contacto">
+<section class="brands on-paper" aria-labelledby="brands-t">
   <div class="wrap">
-    <div class="sec-h rv"><div class="idx">// 08 · contacto</div><h2>Hablemos de <span class="grad">tu proyecto</span></h2></div>
+    <div class="sec-h"><h2 id="brands-t">Trabajamos con las mejores marcas</h2></div>
+    <div class="logos" id="logos"></div>
+  </div>
+</section>
+
+<section id="contacto" style="padding-top:0" class="on-paper" aria-labelledby="contact-t">
+  <div class="wrap">
+    <div class="sec-h"><h2 id="contact-t">Contacto</h2><p class="lead">Llámanos, escríbenos o pásate por la tienda en Colindres.</p></div>
     <div class="contact">
-      <div class="cards rv">
-        <a class="cc" href="tel:+34942651370"><div class="ic"><svg><use href="#i-phone"/></svg></div><div><small>Teléfono</small><b>942 65 13 70</b></div><button class="copy" data-copy="942 65 13 70">copiar</button></a>
-        <a class="cc" href="mailto:eurotec@eurotec.es"><div class="ic"><svg><use href="#i-mail"/></svg></div><div><small>Email</small><b>eurotec@eurotec.es</b></div><button class="copy" data-copy="eurotec@eurotec.es">copiar</button></a>
-        <a class="cc" href="https://www.google.com/maps/search/?api=1&query=43.3958903,-3.4503573" target="_blank" rel="noopener"><div class="ic"><svg><use href="#i-pin"/></svg></div><div><small>Dirección</small><b>C/ Heliodoro Fernández, 6 bajo</b><br><span style="color:var(--mut)">39750 Colindres (Cantabria)</span></div></a>
-        <a class="cc" href="https://eurotechelp.freshdesk.com" target="_blank" rel="noopener"><div class="ic"><svg><use href="#i-ticket"/></svg></div><div><small>Soporte</small><b>Portal de tickets ↗</b></div></a>
+      <div class="cards">
+        <a class="cc" href="tel:+34942651370"><span class="badge"><svg class="ico"><use href="#i-phone"/></svg></span><span><small>Teléfono</small><b>942 65 13 70</b></span><button class="copy" data-copy="942 65 13 70">Copiar</button></a>
+        <a class="cc" href="mailto:eurotec@eurotec.es"><span class="badge"><svg class="ico"><use href="#i-mail"/></svg></span><span><small>Email</small><b>eurotec@eurotec.es</b></span><button class="copy" data-copy="eurotec@eurotec.es">Copiar</button></a>
+        <a class="cc" href="https://www.google.com/maps/search/?api=1&query=43.3958903,-3.4503573" target="_blank" rel="noopener"><span class="badge"><svg class="ico"><use href="#i-pin"/></svg></span><span><small>Dirección</small><b>C/ Heliodoro Fernández, 6 bajo</b><br><span style="color:var(--mut)">39750 Colindres (Cantabria)</span></span></a>
+        <a class="cc" href="https://eurotechelp.freshdesk.com" target="_blank" rel="noopener"><span class="badge"><svg class="ico"><use href="#i-ticket"/></svg></span><span><small>Soporte</small><b>Portal de tickets</b></span></a>
       </div>
-      <div class="map rv">
+      <div class="map">
         <iframe loading="lazy" title="Mapa de Eurotec en Colindres" src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d11596.390228741444!2d-3.4503573!3d43.3958903!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x8e429b0af4e9a61!2sEurotec%20Sistemas%20y%20Desarrollos%20Inform%C3%A1ticos%20SL!5e0!3m2!1ses!2ses!4v1584057254239!5m2!1ses!2ses" allowfullscreen referrerpolicy="no-referrer-when-downgrade"></iframe>
       </div>
     </div>
@@ -560,148 +591,152 @@ dialog .x{position:sticky;top:0;float:right;background:var(--card);border:1px so
   <div class="wrap">
     <div class="cols">
       <div>
-        <a href="#inicio" class="logo" style="margin-bottom:1rem"><svg viewBox="0 0 64 64"><rect width="64" height="64" rx="16" fill="url(#lg)"/><path d="M20 17h25v7H28v5h15v7H28v5h17v7H20z" fill="#05070d"/></svg><span>Eurotec</span></a>
+        <a href="#inicio" class="brand" style="margin-bottom:1rem"><svg viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="15" fill="#1b3bd0"/><path d="M21 17h23v7H29v5h13v7H29v5h15v7H21z" fill="#fff"/><rect x="47" y="41" width="6" height="7" rx="1.5" fill="#ffb81c"/></svg><b>Eurotec</b></a>
         <p>Eurotec Sistemas y Desarrollos Informáticos S.L.U.<br>C/ Heliodoro Fernández, 6 bajo<br>39750 Colindres (Cantabria)</p>
       </div>
-      <div><h5>Servicios</h5>
+      <div><h4>Servicios</h4>
         <a href="#servicios" data-goto="1">Servicios a empresas</a><a href="#servicios" data-goto="2">Desarrollos software</a><a href="#servicios" data-goto="3">Copias de seguridad</a><a href="#servicios" data-goto="4">Recuperación de datos</a><a href="#servicios" data-goto="5">Diseño web y hosting</a><a href="#servicios" data-goto="6">Reparación y venta</a>
       </div>
-      <div><h5>Empresa</h5><a href="#inicio">Inicio</a><a href="#nosotros">Nosotros</a><a href="#soporte">Soporte remoto</a><a href="https://eurotechelp.freshdesk.com" target="_blank" rel="noopener">Soporte tickets</a><a href="#contacto">Contacto</a></div>
-      <div><h5>Legal</h5><button class="lk" data-modal="legal">Aviso legal</button><button class="lk" data-modal="priv">Privacidad</button><button class="lk" data-modal="mapa">Mapa web</button></div>
+      <div><h4>Mapa web</h4><a href="#inicio">Inicio</a><a href="#servicios">Servicios</a><a href="#nosotros">Nosotros</a><a href="#soporte">Soporte remoto</a><a href="https://eurotechelp.freshdesk.com" target="_blank" rel="noopener">Soporte tickets</a><a href="#contacto">Contacto</a></div>
+      <div><h4>Contacto</h4><a href="tel:+34942651370">942 65 13 70</a><a href="mailto:eurotec@eurotec.es">eurotec@eurotec.es</a></div>
+      <div class="legal">
+        <details id="aviso-legal"><summary>Aviso legal</summary>
+          <p><b style="color:#fff">Información general.</b> Titular: Eurotec Sistemas y Desarrollos Informáticos S.L.U. · C/ Pablo Puente, 2 bajo, 39750 Colindres (Cantabria) · Tel. 942 65 13 70 · eurotec@eurotec.es</p>
+          <p><b style="color:#fff">Acceso y uso.</b> Usar este sitio implica aceptar estas condiciones y hacerlo conforme a la ley. El uso por menores es responsabilidad de sus padres o tutores.</p>
+          <p><b style="color:#fff">Limitaciones.</b> Se prohíbe copiar, modificar, redistribuir o crear obras derivadas de los contenidos, software o servicios del sitio, y cualquier uso ilícito.</p>
+          <p><b style="color:#fff">Enlaces a terceros.</b> El titular no responde del contenido de sitios de terceros enlazados y retirará los enlaces a contenidos ilícitos en cuanto lo sepa.</p>
+          <p><b style="color:#fff">Propiedad intelectual.</b> Los contenidos pertenecen al titular o cuenta con autorización para usarlos. Se prohíbe su uso no autorizado.</p>
+          <p><b style="color:#fff">Legislación.</b> Se aplica la ley española; las controversias van a los juzgados del domicilio del usuario. Los consumidores pueden acudir a la plataforma europea de resolución de litigios en línea.</p>
+        </details>
+        <details id="privacidad"><summary>Privacidad</summary>
+          <p>Eurotec Sistemas y Desarrollos Informáticos S.L.U. informa sobre su política de tratamiento de los datos personales recogidos al navegar por el sitio o contratar sus servicios, y garantiza el cumplimiento del Reglamento (UE) 2016/679 (RGPD) y de la Ley Orgánica 3/2018.</p>
+          <p>Contacto: C/ Heliodoro Fernández, 6 bajo, 39750 Colindres (Cantabria) · 942 65 13 70 · eurotec@eurotec.es</p>
+        </details>
+        <details><summary>Soporte técnico</summary>
+          <p><a href="#soporte">Soporte remoto (TeamViewer y AnyDesk)</a><a href="https://eurotechelp.freshdesk.com" target="_blank" rel="noopener">Portal de tickets</a></p>
+        </details>
+      </div>
     </div>
     <div class="fund"><img src="https://www.eurotec.es/images/plan_recuperacion.jpg" alt="Plan de Recuperación, Transformación y Resiliencia" loading="lazy" onerror="this.parentNode.remove()"></div>
-    <div class="copyline"><span>© <span id="yr"></span> Eurotec Sistemas y Desarrollos Informáticos S.L.U.</span><span>tel 942 65 13 70 · eurotec@eurotec.es</span></div>
+    <div class="base"><span>© <span id="yr">2026</span> Eurotec Sistemas y Desarrollos Informáticos S.L.U.</span><span>Colindres, Cantabria</span></div>
   </div>
 </footer>
 
-<div class="fab"><a href="tel:+34942651370" aria-label="Llamar a Eurotec"><svg width="18" height="18" style="stroke:#05070d"><use href="#i-phone"/></svg>942 65 13 70</a></div>
-<div class="toast" id="toast">Copiado ✓</div>
-
-<dialog id="legal"><div class="in"><button class="x" data-close>✕</button>
-  <h3>Aviso legal</h3>
-  <h4>Información general</h4>
-  <p>Titular: <strong>Eurotec Sistemas y Desarrollos Informáticos S.L.U.</strong> · C/ Pablo Puente, 2 bajo, 39750 Colindres (Cantabria) · Tel. 942 65 13 70 · eurotec@eurotec.es</p>
-  <h4>Condiciones de acceso y utilización</h4>
-  <p>El acceso y uso de este sitio web implica la aceptación de estas condiciones. El usuario se compromete a utilizarlo conforme a la ley y a este aviso legal. El uso por menores es responsabilidad de sus padres o tutores.</p>
-  <h4>Limitaciones de uso</h4>
-  <p>Queda prohibido copiar, modificar, redistribuir o crear obras derivadas de los contenidos, software o servicios del sitio, así como cualquier uso ilícito.</p>
-  <h4>Enlaces a sitios de terceros</h4>
-  <p>Este sitio contiene enlaces a sitios de terceros cuyo contenido no es responsabilidad del titular. Se retirarán los enlaces a contenidos ilícitos en cuanto se tenga conocimiento de ellos.</p>
-  <h4>Propiedad intelectual e industrial</h4>
-  <p>El titular es propietario de los contenidos y derechos de propiedad industrial del sitio, o cuenta con autorización para su uso. Queda prohibido su uso no autorizado; el titular no responde de las infracciones cometidas por los usuarios.</p>
-  <h4>Legislación aplicable y jurisdicción</h4>
-  <p>Se aplica la legislación española. Las controversias se someterán a los juzgados del domicilio del usuario. Los consumidores pueden acudir a la plataforma europea de resolución de litigios en línea.</p>
-</div></dialog>
-<dialog id="priv"><div class="in"><button class="x" data-close>✕</button>
-  <h3>Política de privacidad</h3>
-  <p><strong>Eurotec Sistemas y Desarrollos Informáticos S.L.U.</strong> informa a los usuarios sobre su política de tratamiento de los datos personales recogidos al navegar por el sitio web o al contratar sus servicios.</p>
-  <p>Eurotec garantiza el cumplimiento del Reglamento (UE) 2016/679 General de Protección de Datos (RGPD) y de la Ley Orgánica 3/2018 de Protección de Datos Personales y garantía de los derechos digitales.</p>
-  <h4>Contacto</h4>
-  <p>C/ Heliodoro Fernández, 6 bajo, 39750 Colindres (Cantabria) · 942 65 13 70 · eurotec@eurotec.es</p>
-</div></dialog>
-<dialog id="mapa"><div class="in"><button class="x" data-close>✕</button>
-  <h3>Mapa web</h3>
-  <div class="acts" style="margin-top:1rem">
-    <div><a href="#inicio" data-close>Inicio</a></div><div><a href="#servicios" data-close>Servicios</a></div>
-    <div><a href="#servicios" data-goto="1" data-close>Servicios a empresas</a></div><div><a href="#servicios" data-goto="2" data-close>Desarrollos software</a></div>
-    <div><a href="#servicios" data-goto="3" data-close>Copias de seguridad remotas</a></div><div><a href="#servicios" data-goto="4" data-close>Recuperación de datos</a></div>
-    <div><a href="#servicios" data-goto="5" data-close>Diseño web y hosting</a></div><div><a href="#servicios" data-goto="6" data-close>Reparación y venta de equipos</a></div>
-    <div><a href="#nosotros" data-close>Nosotros</a></div><div><a href="#soporte" data-close>Soporte remoto</a></div>
-    <div><a href="#contacto" data-close>Contacto</a></div><div><a href="https://eurotechelp.freshdesk.com" target="_blank" rel="noopener">Soporte tickets</a></div>
-  </div>
-</div></dialog>
+<a href="tel:+34942651370" class="btn call fab" aria-label="Llamar a Eurotec al 942 65 13 70"><svg class="ico"><use href="#i-phone"/></svg><span>Llamar</span></a>
+<div class="toast" id="toast" role="status">Copiado</div>
 
 <script>
+{
 const $=(s,c=document)=>c.querySelector(s), $$=(s,c=document)=>[...c.querySelectorAll(s)];
 const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
 $('#yr').textContent=new Date().getFullYear();
 
+const SERV=[
+  {n:1,t:'Servicios a empresas',s:'Empresas',i:'i-biz'},
+  {n:2,t:'Desarrollos software',s:'Software',i:'i-code'},
+  {n:3,t:'Copias de seguridad remotas',s:'Backups',i:'i-cloud'},
+  {n:4,t:'Recuperación de datos',s:'Datos',i:'i-disk'},
+  {n:5,t:'Diseño web y hosting',s:'Web',i:'i-web'},
+  {n:6,t:'Reparación y venta de equipos',s:'Equipos',i:'i-tool'}];
+
 /* menú móvil */
-$('#burger').onclick=()=>$('#menu').classList.toggle('open');
-$$('#menu a').forEach(a=>a.addEventListener('click',()=>$('#menu').classList.remove('open')));
+const menu=$('#menu'),burger=$('#burger');
+burger.onclick=()=>{const o=menu.classList.toggle('open');burger.setAttribute('aria-expanded',o)};
+$$('#menu a').forEach(a=>a.addEventListener('click',()=>{menu.classList.remove('open');burger.setAttribute('aria-expanded',false)}));
 
-/* texto que se escribe */
-const words=['empresas.','profesionales.','administraciones.','particulares.','comercios.'];
-let wi=0,ci=0,del=false;
-(function type(){const w=words[wi];$('#typed').textContent=w.slice(0,ci);
-  if(!del&&ci<w.length)ci++;else if(del&&ci>0)ci--;else{del=!del;if(!del)wi=(wi+1)%words.length}
-  setTimeout(type,del?45:(ci===w.length?1600:95))})();
-
-/* terminal */
-const lines=[
- ['$ ','k','eurotec --status'],['→ comprobando servicios...','m'],
- ['✓ reparación y venta de equipos','g'],['✓ diseño web y hosting','g'],['✓ servicios a empresas','g'],
- ['✓ software de gestión (PYMES y comercios)','g'],['✓ copias de seguridad locales y online','g'],['✓ recuperación de datos','g'],
- ['$ ','k','eurotec --contacto'],['☎ 942 65 13 70','p'],['✉ eurotec@eurotec.es','p'],['⌖ Colindres, Cantabria','p'],['● todos los sistemas operativos','g']];
-(async function(){const t=$('#term');const sl=ms=>new Promise(r=>setTimeout(r,reduce?0:ms));
-  for(const l of lines){const el=document.createElement('div');t.appendChild(el);
-    if(l.length===3){el.innerHTML='<span class="k">'+l[0]+'</span>';for(const ch of l[2]){el.innerHTML+=ch;await sl(45)}}
-    else{el.className=l[1];el.textContent=l[0];await sl(230)}}})();
-
-/* explorador de servicios */
-function showTab(n){$$('#tabs button').forEach(b=>b.classList.toggle('on',b.dataset.t==n));$$('.pv').forEach(p=>p.classList.toggle('on',p.dataset.p==n))}
-$$('#tabs button').forEach(b=>b.onclick=()=>showTab(b.dataset.t));
+/* pestañas de servicios */
+$('#tabs').innerHTML=SERV.map(s=>`<button role="tab" id="tab${s.n}" data-t="${s.n}" aria-selected="false"><svg class="ico"><use href="#${s.i}"/></svg>${s.t}</button>`).join('');
+function showTab(n,focus){
+  $$('#tabs button').forEach(b=>{const on=b.dataset.t==n;b.setAttribute('aria-selected',on);b.tabIndex=on?0:-1;if(on&&focus)b.focus()});
+  $$('.pv').forEach(p=>p.classList.toggle('on',p.dataset.p==n));
+  $$('.chip').forEach(c=>c.classList.toggle('hot',c.dataset.goto==n));
+}
+$$('#tabs button').forEach(b=>{b.onclick=()=>showTab(b.dataset.t);
+  b.onkeydown=e=>{const k=e.key;if(!['ArrowDown','ArrowUp','ArrowLeft','ArrowRight'].includes(k))return;e.preventDefault();
+    let n=+b.dataset.t+((k==='ArrowDown'||k==='ArrowRight')?1:-1);n=n<1?6:n>6?1:n;showTab(n,true)}});
+showTab(1);
 document.addEventListener('click',e=>{const g=e.target.closest('[data-goto]');if(!g)return;e.preventDefault();showTab(g.dataset.goto);
-  const d=g.closest('dialog');if(d)d.close();$('#servicios').scrollIntoView({behavior:reduce?'auto':'smooth'})});
+  $('#servicios').scrollIntoView({behavior:reduce?'auto':'smooth'})});
+
+/* placa base */
+const svgNS='http://www.w3.org/2000/svg';
+const CH=[ // x,y del chip (120x64) y pista hacia la CPU (205..355 x 160..280)
+  {x:40, y:46, p:'M160 78 H190 V190 H205'},
+  {x:400,y:46, p:'M400 78 H370 V190 H355'},
+  {x:40, y:188,p:'M160 220 H205'},
+  {x:400,y:188,p:'M400 220 H355'},
+  {x:40, y:330,p:'M160 362 H190 V250 H205'},
+  {x:400,y:330,p:'M400 362 H370 V250 H355'}];
+const ORDER=[1,2,4,3,5,6];
+let tr='',ch='';
+CH.forEach((c,i)=>{const s=SERV[ORDER[i]-1];
+  tr+=`<path class="trace" data-k="${s.n}" d="${c.p}"/>`;
+  ch+=`<g transform="translate(${c.x} ${c.y})"><g class="chip" data-goto="${s.n}" tabindex="0" role="button" aria-label="${s.t}" style="animation-delay:${900+i*60}ms">
+    <rect class="body" width="120" height="64" rx="10"/>
+    <text x="16" y="29">${s.s}</text><text class="s" x="16" y="47">ver servicio</text>
+  </g></g>`;
+});
+// pistas decorativas extra
+['M230 160 V96 H300','M330 160 V120','M230 280 V330 H290','M330 280 V346'].forEach(d=>tr+=`<path class="trace" d="${d}" style="opacity:.55"/>`);
+tr+=['300,96','330,120','290,330','330,346'].map(p=>{const[x,y]=p.split(',');return `<circle class="pad" cx="${x}" cy="${y}" r="5" style="animation-delay:1000ms"/>`}).join('');
+$('#traces').innerHTML=tr;$('#chips').innerHTML=ch;
+let pins='';for(let i=0;i<6;i++){pins+=`<rect class="pin" x="${18+i*22}" y="-8" width="6" height="8" rx="1"/><rect class="pin" x="${18+i*22}" y="120" width="6" height="8" rx="1"/>`}
+$('#pins').innerHTML=pins;
+$$('#traces .trace').forEach((p,i)=>{p.style.setProperty('--len',Math.ceil(p.getTotalLength()));p.style.animationDelay=(i*70)+'ms'});
+$('#board').classList.add('drawn');
+$$('.chip').forEach(c=>{
+  const k=c.dataset.goto,hot=on=>$$(`.trace[data-k="${k}"]`).forEach(t=>t.classList.toggle('hot',on));
+  c.addEventListener('pointerenter',()=>hot(true));c.addEventListener('pointerleave',()=>hot(false));
+  c.addEventListener('focus',()=>hot(true));c.addEventListener('blur',()=>hot(false));
+  c.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();c.dispatchEvent(new MouseEvent('click',{bubbles:true}))}});
+});
 
 /* niveles de seguridad */
-function lvl(n){$$('#levels button').forEach(b=>b.classList.toggle('on',b.dataset.l==n));$$('#secstack div').forEach((d,i)=>setTimeout(()=>d.classList.toggle('act',i<n),i*90))}
+function lvl(n){$$('#levels button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.l==n));
+  $$('#layers div').forEach((d,i)=>setTimeout(()=>d.classList.toggle('act',i<n),reduce?0:i*45))}
 $$('#levels button').forEach(b=>b.onclick=()=>lvl(+b.dataset.l));lvl(4);
 
-/* efecto foco en tarjetas */
-$$('.area').forEach(a=>a.addEventListener('pointermove',e=>{const r=a.getBoundingClientRect();a.style.setProperty('--x',e.clientX-r.left+'px');a.style.setProperty('--y',e.clientY-r.top+'px')}));
-
 /* asistente */
-const ans=[
- ['Reparación y venta de equipos','Diagnosticamos la avería y te damos presupuesto antes de empezar. Reparamos sobremesa, portátiles, impresoras y TPVs.',6],
- ['Recuperación de datos','No sigas usando el disco y no lo dejes en manos inexpertas. Llámanos cuanto antes.',4],
- ['Diseño web y hosting','Diseño y alojamiento web, gestión de dominios y soporte técnico.',5],
- ['Servicios a empresas','Mantenimiento preventivo y correctivo, redes locales y seguridad integral.',1],
- ['Desarrollos software','Software de gestión a medida para PYMES y comercios.',2],
- ['Soporte remoto','Descarga TeamViewer QuickSupport o AnyDesk y llámanos: nos conectamos a tu equipo.',0]];
-$$('#opts button').forEach(b=>b.onclick=()=>{$$('#opts button').forEach(x=>x.classList.toggle('on',x===b));const a=ans[b.dataset.a];
-  $('#answer').innerHTML=`<div class="mono">&gt; servicio recomendado</div><h4>${a[0]}</h4><p>${a[1]}</p><div style="display:flex;gap:.6rem;flex-wrap:wrap">${a[2]?`<button class="btn pri" data-goto="${a[2]}">Ver servicio →</button>`:`<a class="btn pri" href="#soporte">Ir a soporte →</a>`}<a class="btn" href="tel:+34942651370">☎ Llamar</a></div>`});
+const ANS=[
+  {q:'Mi ordenador o impresora no funciona',i:'i-pc',t:'Reparación y venta de equipos',d:'Diagnosticamos la avería y te damos presupuesto antes de empezar. Reparamos sobremesa, portátiles, impresoras y TPVs.',g:6},
+  {q:'He perdido archivos o el disco falla',i:'i-disk',t:'Recuperación de datos',d:'Deja de usar el disco y no lo pongas en manos inexpertas. Llámanos cuanto antes.',g:4},
+  {q:'Quiero una web o un dominio',i:'i-web',t:'Diseño web y hosting',d:'Diseño y alojamiento web, gestión de dominios y soporte técnico.',g:5},
+  {q:'Mi empresa necesita mantenimiento o red',i:'i-biz',t:'Servicios a empresas',d:'Mantenimiento preventivo y correctivo, redes locales y seguridad integral.',g:1},
+  {q:'Busco un programa de gestión',i:'i-code',t:'Desarrollos software',d:'Software de gestión a medida para PYMES y comercios.',g:2},
+  {q:'Quiero proteger mis datos',i:'i-cloud',t:'Copias de seguridad remotas',d:'Copias automáticas locales y backups online a través de Internet.',g:3},
+  {q:'Necesito ayuda en mi equipo ahora',i:'i-head',t:'Soporte remoto',d:'Descarga TeamViewer QuickSupport o AnyDesk y llámanos: un técnico se conecta a tu equipo.',g:0}];
+$('#opts').innerHTML=ANS.map((a,i)=>`<button data-a="${i}" aria-pressed="false"><svg class="ico"><use href="#${a.i}"/></svg>${a.q}</button>`).join('');
+const ansEl=$('#answer');
+$$('#opts button').forEach(b=>b.onclick=()=>{
+  $$('#opts button').forEach(x=>x.setAttribute('aria-pressed',x===b));const a=ANS[b.dataset.a];
+  ansEl.classList.add('out');
+  setTimeout(()=>{ansEl.innerHTML=`<small>Tu servicio</small><h3>${a.t}</h3><p>${a.d}</p><div class="ctas">${a.g?`<button class="btn call" data-goto="${a.g}">Ver el servicio<svg class="ico"><use href="#i-arrow"/></svg></button>`:`<a class="btn call" href="#soporte">Ir a soporte<svg class="ico"><use href="#i-arrow"/></svg></a>`}<a class="btn ghost" href="tel:+34942651370"><svg class="ico"><use href="#i-phone"/></svg>942 65 13 70</a></div>`;ansEl.classList.remove('out')},reduce?0:160);
+});
 
-/* descargas soporte */
-const D={win:[['TeamViewer QuickSupport','https://www.eurotec.es/archivos/soporte/TeamViewerQS.exe','.exe · Windows'],['AnyDesk','https://www.eurotec.es/archivos/soporte/AnyDesk.exe','.exe · Windows']],
- mac:[['TeamViewer QuickSupport','https://www.eurotec.es/archivos/soporte/TeamViewerQS.dmg','.dmg · Mac OS'],['AnyDesk','https://www.eurotec.es/archivos/soporte/anydesk.dmg','.dmg · Mac OS']]};
-function os(k){$$('#os button').forEach(b=>b.classList.toggle('on',b.dataset.os===k));$('#dlist').innerHTML=D[k].map(d=>`<a href="${d[1]}"><span><b>${d[0]}</b><small>${d[2]}</small></span><span class="arr">descargar ↓</span></a>`).join('')}
+/* descargas de soporte */
+const DL={win:[['TeamViewer QuickSupport','https://www.eurotec.es/archivos/soporte/TeamViewerQS.exe','Instalador .exe para Windows'],['AnyDesk','https://www.eurotec.es/archivos/soporte/AnyDesk.exe','Instalador .exe para Windows']],
+  mac:[['TeamViewer QuickSupport','https://www.eurotec.es/archivos/soporte/TeamViewerQS.dmg','Imagen .dmg para Mac OS'],['AnyDesk','https://www.eurotec.es/archivos/soporte/anydesk.dmg','Imagen .dmg para Mac OS']]};
+function os(k){$$('#os button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.os===k));
+  $('#dl').innerHTML=DL[k].map(d=>`<a href="${d[1]}"><span><b>${d[0]}</b><small>${d[2]}</small></span><svg class="ico"><use href="#i-down"/></svg></a>`).join('')}
 $$('#os button').forEach(b=>b.onclick=()=>os(b.dataset.os));
-const isMac=/Mac/i.test(navigator.platform||navigator.userAgent);os(isMac?'mac':'win');
-$('#detected').textContent='● detectado: '+(isMac?'Mac OS':'Windows');
+const isMac=/Mac/i.test(navigator.userAgentData?.platform||navigator.platform||navigator.userAgent);
+os(isMac?'mac':'win');$('#detected').textContent='Hemos detectado '+(isMac?'Mac OS':'Windows')+' en tu equipo.';
 
 /* marcas */
-const brands=['Acer','AMD','ASUS','Canon','Dell','HP','Kingston','Lenovo','Logitech','Seagate','Thermaltake','TP-Link','Ubiquiti','WD','Velneo','Intel'];
-$('#track').innerHTML=[...brands,...brands].map(b=>`<span>${b}</span>`).join('');
+$('#logos').innerHTML=['Acer','AMD','ASUS','Canon','Dell','HP','Kingston','Lenovo','Logitech','Seagate','Thermaltake','TP-Link','Ubiquiti','WD','Velneo','Intel'].map(b=>`<span>${b}</span>`).join('');
 
 /* copiar */
-$$('.copy').forEach(b=>b.onclick=e=>{e.preventDefault();e.stopPropagation();navigator.clipboard?.writeText(b.dataset.copy);const t=$('#toast');t.classList.add('show');setTimeout(()=>t.classList.remove('show'),1500)});
+const toast=$('#toast');let tt;
+$$('.copy').forEach(b=>b.onclick=async e=>{e.preventDefault();e.stopPropagation();
+  try{await navigator.clipboard.writeText(b.dataset.copy);toast.textContent='Copiado: '+b.dataset.copy}catch(_){toast.textContent=b.dataset.copy}
+  toast.classList.add('show');clearTimeout(tt);tt=setTimeout(()=>toast.classList.remove('show'),1800)});
 
-/* modales */
-$$('[data-modal]').forEach(b=>b.onclick=()=>$('#'+b.dataset.modal).showModal());
-$$('dialog').forEach(d=>{d.addEventListener('click',e=>{if(e.target===d||e.target.closest('[data-close]'))d.close()})});
-
-/* aparecer al hacer scroll + barras */
-const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
-$$('.rv').forEach(el=>io.observe(el));
-const bars=$$('#bars i');const bio=new IntersectionObserver(es=>{if(es[0].isIntersecting){const f=()=>bars.forEach(b=>b.style.height=(25+Math.random()*75)+'%');f();if(!reduce)setInterval(f,2200);bio.disconnect()}});bio.observe($('#bars'));
-
-/* menú activo */
+/* enlace activo del menú */
 const secs=['inicio','servicios','nosotros','soporte','contacto'].map(id=>document.getElementById(id));
-addEventListener('scroll',()=>{let cur='inicio';secs.forEach(s=>{if(s.getBoundingClientRect().top<160)cur=s.id});$$('#menu a').forEach(a=>a.classList.toggle('on',a.getAttribute('href')==='#'+cur))},{passive:true});
-
-/* brillo del cursor */
-const glow=$('#glow');addEventListener('pointermove',e=>{glow.style.left=e.clientX+'px';glow.style.top=e.clientY+'px'});
-
-/* red de partículas */
-(function(){if(reduce)return;const c=$('#net'),x=c.getContext('2d');let W,H,P=[];
-  function rs(){W=c.width=innerWidth;H=c.height=innerHeight;const n=Math.min(90,Math.floor(W*H/16000));P=Array.from({length:n},()=>({x:Math.random()*W,y:Math.random()*H,vx:(Math.random()-.5)*.35,vy:(Math.random()-.5)*.35}))}
-  rs();addEventListener('resize',rs);let m={x:-999,y:-999};addEventListener('pointermove',e=>{m.x=e.clientX;m.y=e.clientY});
-  (function draw(){x.clearRect(0,0,W,H);for(const p of P){p.x+=p.vx;p.y+=p.vy;if(p.x<0||p.x>W)p.vx*=-1;if(p.y<0||p.y>H)p.vy*=-1}
-    for(let i=0;i<P.length;i++){const a=P[i];for(let j=i+1;j<P.length;j++){const b=P[j],d=Math.hypot(a.x-b.x,a.y-b.y);if(d<130){x.strokeStyle=`rgba(99,102,241,${(1-d/130)*.35})`;x.beginPath();x.moveTo(a.x,a.y);x.lineTo(b.x,b.y);x.stroke()}}
-      const dm=Math.hypot(a.x-m.x,a.y-m.y);if(dm<180){x.strokeStyle=`rgba(34,211,238,${(1-dm/180)*.6})`;x.beginPath();x.moveTo(a.x,a.y);x.lineTo(m.x,m.y);x.stroke()}
-      x.fillStyle='rgba(34,211,238,.7)';x.beginPath();x.arc(a.x,a.y,1.5,0,7);x.fill()}
-    requestAnimationFrame(draw)})()})();
+const navLinks=$$('#menu a[href^="#"]');
+const spy=()=>{let cur='inicio';secs.forEach(s=>{if(s.getBoundingClientRect().top<140)cur=s.id});navLinks.forEach(a=>a.classList.toggle('on',a.getAttribute('href')==='#'+cur))};
+addEventListener('scroll',spy,{passive:true});spy();
+}
 </script>
 </body>
 </html>
